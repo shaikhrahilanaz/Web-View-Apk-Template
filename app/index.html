@@ -1,55 +1,2606 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bare Web Template</title>
-    <script>
-      // Apply the saved theme before first paint, so there is no flash.
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#3250D2" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Dear Rahi" />
+<title>Dear Rahi</title>
+<link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCADAAMADASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABgIDBAUHAQgA/8QARBAAAgEDAgQDBAkBBgUCBwAAAQIDAAQRBSEGEjFBE1FhInGBkQcUMkJSobHB0SMVQ1Ni4fAWJCUzcnOCRGOSorLS8f/EABsBAAIDAQEBAAAAAAAAAAAAAAQFAQIDBgAH/8QAMBEAAgIBAwIFAwMEAwEAAAAAAQIAAxEEEiExQQUTIlFhcZHwMoGxFCOh8VLB0eH/2gAMAwEAAhEDEQA/APMOa+r6vq+xTnRO4pQrgFLUVMmKQU8gpCinlqRKMYtaeQZptR6U8gq0zjq9KeWkJTyrUiVMUoqQgppFzUhR2rQCVMcTcVJQU1GtSoomkdURSzsQqqoyST0AqwEpOoKkqKSYWikZHUq6EqwIwQR1BFOIKuJUxxBvTw2pCLTwWriUMUtOrSFFOBauJSLFdFfYpQFexPT5RvTgpIFOAbVUyRMKroFcpQGaXYjTMUBilikgU4oxU4kExa0/EvOQKaUVIg9lwanEoTCfSeD73VdL1LUYIi9vpyI87AZChmCj9apZYTE5B7VqXCP0warw1wrqujQzJyXEarATEhMR5sMem+Vz9rO9ZvfXD3ty8znmdzknAH6UPS1xdhYMDtLPswNsjoM0T6fwTrV9Gsi2ngxNuGnYJke47/lVFZSva3UM0QUyxOHUEZGQcjbvWgxcY8SXoBh0qMsfvLbu2fmaJbcOkGcntK1fo81Mf31nny8Rv/1rj8C6xEPZhhl9I5hn5HFEUOo8ZTpyG3mSPm5uVbZQM4x5eVXOl2HGepOVh029uQPtctsCB7zjFZNcyDLMPvKeozNLjSrzTzi7tZoD5yIQPn0pdsvLIhJKgEHmAyR6itZludX0aQW+p6dJAzf3c0ZUMPccg01Lw1oWuKTHGdNu26PEP6ZPqnT5YqRqxjLDj3HMttMzR0UyMUD+Hnbn3b4+tLEZCI2Vw2dgdxjzHar3XOFtQ0Bw11GHt22S5iPNG3x7H0OKrJ40E8hiyYeY8mV5SR22ycfM0bW6uAVORKEEdYwq4pwDJqfqVjbWlwyWl9HeQDAWVUZCfZBPsncAEkeuDTEcWSK0VgRkShHacSMntTnhkUScP8PS6tfWltGpZ55UjAHqQKsOMOF30LXdTs+TCwTuq/8AjnK/kRWP9VX5nlZ56z3lnbu7QMApYWnHj5Sa4BRGcyAJwCl4r5RvTnLVSZYCYPy0sCuYpQGaBh8Wi8zAZAycZPQe+tsuPoy4b0KCNLlb3UZSgZrhZvDibI6qF+75ZJrE1XNTYFnm5IEMr52WNST8hVWUkg5mVilsYOIcalZcG2OQqTtIP7uK5Ln+B86GblreeTksrDwkJwoLGR2/36CjLgT6JtV4u1KKzVfDdhzFM7qvmx6KPmfSt2tvoT0LhuEwTavyXeMM0MSnf1JJJ+YoO7xCihthOT95ZKWIyOZ5w03gzUbvlabltYz/AIm7H/2j98UY6ZwPpkABmEl1J/8AMOF+QrQNS4CvdNkElvMl5ZM3KJkGChPQMO2fMZBop4f4LcWzrdvGkEhVn51HUdMHHN36bA1R9eu3eG4mFj7DgwP0PhkyQ3Emn6fGIrZQ0vhIoKAsAD5nc0UwcM3kwjYRKnmWOM/Cjqzbh3RownhtcY7KfDT8v5qQ/H2n2J5LeCyiHT2Y+c/Peldmtuc/20/Pz4mStu/MwZj4Oa4msoFYqZSFlJHTc5x8B86LdU1l9Pto7DTI1t7S39heVcZI65Pc1RX/ANI4WeC4TnlEThioTGR3HXyzVpbaxc2yPPZRwappNywnijm3WOUdGHkR0K+lCWi19ptH0HzC6TtBA4/aSJbJ57C1h1tonN/kraOuZETG0p/Dv07ms+fhq3M0ilGikjYo3JsCQcHajm1aeKWfW9YmJZm52Z/tSt2VR+XpUnSr/TtTRhqFtyM7FjIvmTmoqtenJHI746ftCQoYiZ6NMnsYZFKrcWzjDxsvMpHqKA+I+C4oBJqGn+J9SXJlgHtPD6jPVfzHrXpKfho2qC702QXEK7kKcEDuD33G1CWq6X4krTwQiAEkGIdBnsPhtg0ZpfE8NuU/nyIQdJvGDPNaQ+K7BQ564AGTj/8AlO2oUSqWBK53AOM0acX8NNpMy3tgjJZyndUJHhMeoHkD2+VI17hm3t9Nj1DTQfBAVnTOfZI2YH9RXTJrK3Cn/lFz6R1z8TTfoh1fheDULaJtPmg1OQ8kVxNMJV5j2Gw5SemcfGrT6X9V4ZN09vPYS3OqxoA8sMvhcm2yscHmPw286wTTdVksJ4pUYh4nVwR2IOamcQ8QSa3ql9eMSTczPJv5EkilbeE51gv3HGPc/mPiWGoIp8vA+0p7wxtK5jUqhOwJyR8cVGC06QWOa6Fp+DgYgu2JVd6cC0pUzToSqFpIWYv/AMNX2fZETe6QVJg4SvpD7TQIPV8/oKtkucGpcd4R0NCEkTcMZHs+DLdCDdXbSf5Ihyj5mii0srXSkC2kMcfMASUPMxB82659KrIpC4Uk9TjH70SaFoF7rRC28A8NOZnnJOMdt+m3pvvQ1jkfqPE8T7zV/o7uhpPBz3tvtfX9y0ZfODhSFUZ7dSf/AHVeQ8J69qfEb6VdxNb3EftzPKf6cUfeQt0K+o61VcIaRDb6VLpN3KeR5DLbyy+yrOQAyemcAj1zRJqOocQ/2ONDllZrVcITj+o6DpGW7qPKuftyLGKEZPc+3bH09potgYASdDeaNFqo03RhJLYLH4ElzK2Tcv3kA7DPTHlms8u+KZrjKoxfG3Menyq01W7h4M0x57iRTq1whW2tlOSpIxzt5Adfhis4sEuZcBMgYorR0KQX6j3Pf3MztrBILQu1GBrGW5ttYmuBqSJlbZFBCMQpHOT0GCdhv0pFlrhtdLurAW0DNcOreO65dQM7A9s5oN1PijS9Nlcz3L3t5n2khPNv6t0/Wh65+kPUJSRaW9vbJ2yPEb5nb8qYJpGdQGGf8CTuA/SJpeJ5URXnBVVbCnPs98dO5O37Uzbf2jYSNJZX1zbM3XwpCufeO9ZW3F+uSnJ1KZfRMKPyFS7bjDW4SP8AqDuPKRVYfmKI/o3xjiVDTTvrepS3Kz3d3PcSL0aZyxA9M9KMdM4jEZihkXKlVLNzBu3mOh9D086ybTPpA52EepWqlT1lg2I96n9jRfDJBd24uLOZZYX+8h/I+XuNC36bjDriFVOO827RL6W2bxbRzlftJ6Y3yKudQ06DXLSS8tVEdwozLCOx8x6Vi3DnEcmlSmNuZkbb7RGB5e6tS07Wfq7RXMLAq4yR2K9xiua1mlep9y9ff3jnTEHiUWq6JbzJcWzYlglXlcquAfUeRz+YoF0exbT2u9GvBzrHkKT0eNuv65+Nbbd6BLMfrJkjtYpfaWOTdjn0oI4o0OWzuba9IRhkxmSL7JB6A+Va6PWgjy89f5m91CtyJ531CyfT764tnzzQyMnvwa+srY3M6RjlyxwOZgB8ztRFxxb+FxBOwG0yJJ8SMH9KHoso2a7aqw2VBvcTl7atjlfaaFrf0dS6Xw1YagZbYyOHMoEy43OVwc4bbyrPTHysatbnW7m6sLWzdyYbbn5AT05jk1WjJNZaZbUUi1snJ/mS4Un0jE6o9KWAa6q04FrYtPBZl0eiakxwLKcn/wAav9M4V1mWOSI20UUc3LzNNy8wwcjB3I9cdaMrO3YkeyaNeHtAk1K6ggUHMsiovc7nFLLtXtHMoCTwIJaDwFbW7IbqR7qTtGvsp8up/Ktd0zh610yyjutTxHFjMNpGAC/w7D1/Wo5sv7BuJYvBU3ETlcsMgEHHTvUG91VULz3MrPLkFnZug/nypTY73ng8TNs5wYnX7lLtHefljhQZEY6KKC7riXWoV8K01a8ithsqLKdvn+1L1viF9R/oJ7FlE7NGrKvPv3ZgNzgD0HagzXeJ4dJTlULLesPYjPRB5t/FMNPpfSAwzJRdnQyXe3Vvpoa+1W5eSaTcBm55ZT6Z/U7UI6rxZd6vmEM1rYb/ANGE+0w/zN3/AEqlee41e+ElxcKZpWAMkrcqj3noAKfsNPuL6XwLdS2cFvwj1JpolKryesknuZEROnYDyqytNKu7oZht5GU/eIwPmaOuHuB1kZWWMTyjdpXHsL7h/NEcz6TpnsDN9crseU4jU+/v8KlrwDtXkzLfnpM1i4YviBkRA+XNmlvoF7FuYg2PwNmi284tWJigEEePuRpzEVX/APFfOd4iw9VAqwew84l1z3g0ImjYq6lWHUEYq50PVrjRroSxEtG20kROzj+fI1Ne9sNUXlmXw37MR0+NVkls1vK0bYJXoR0I868SGG1hCFB6iaessV3bxXUB5opRzA9/d760P6P7/wCtXVtBMciMmQA98A7fMA1jvBt0XW4smPs/91M9ux/Y0ccPXMtrqUJgflkTJUjffrSLX07kZI20jEzaZvrWrxq8dxEY+YrKxbH1fHd/TG+1V889nd2t9bWqObOO3b+tJnmlZd/Ex236DyqvtL7T78usvi20zr/UQKSjY9R1HoabvtQia3ex06JxCxHjTuMFwD9kDsK5layDt/P/AL8RyATxMc49j5tYhHRmhUf/AHGpf0iaFp+krpJsIViLRtHKF+8VxufXfrSOMh9Y4oSFdyBFH8Tv+9d+kK8Fxqdvbg5EEZY+9jn9AK6/Ts39kA8YOftOf1VQ8xz8wJWPNOhKXy+lSrKylvbhIIE5pHOw8vU+lM2fAyYKExzIyRsxCqCWJwABkmr214Xv51DSKkCn/EPtfIUUabpFto0eVw9yR7UpG/uHkKXLddaXvqy3CSoJbpA61VQwrVfo94istJvbZZ7O3PO4T6wc88edsjfHfyrEIdZJxyKB6nenv+IvAOecvINwAehoO/SG5Sh7wepijBhNj+kHjOzvLy5MVtBEiOU8cA+JIRtnrjfHlWPalrL3sn4Y1Psr+59aq9Q1WS6mdnm8QAnDYIHyPSqTUNVFtbSSn7K7AfiPYURpNEtKhRNHO9ix6xev8RiwjEcGGuXHs53Cj8R/YUCuzyu0kjMzucszHJJpyGcT3vj3itKrNl1VuUsPIHBx8qIuLLjR9R1l5dCspbayKoAjvzktygHG22/v8+9M19DBQP3lCOM5kHQNGutavorW1IWTIbmJxyb/AGq2TQ+DHt5ZLSVTGsJLXEsh3LDqSarOBuHTaRIij/nJcFyBuD5e4VpnGesW2n8N23D8VnFHdRky3c683Mc4wuc7k987bbUv1Wpc2Cuvv/j5gzNvyMwC13WVaM2dj/R05NsjYzY7nyWs51LWHuGMVsSsI25hsW/gVP4m1BsC2XZpBzPjsvYVR2VpJd3EcMQy7nA9PWmFNYRJdFxG0SpUa+dStQtI7S6+rR7+EAGc/ebqaQiVruyMzVV5io0qUik4zvjYelJjjqSiVmTCkWXHDAK6omPwPn5Vo3DkRfUQ34QT/v50H8GaTc39231eF5ZpP6UaIMlidz+VbbovAmp6MhmaW0F2wwYhJkqMdNxjO9I/EtTXXlSeTGujTkGXHDFlFP8AXZZFA8KIgZ65JxTM1ulvG7P7Kncn0qdbqbWzWyVeW7lYNKvl5D/fnVZxbPHFY/VUbMjKVZh5nr/Hxrm1y9v1nQFgqzJSon4nub64BWCBmnfI6AdB7+lC9/dvqN7PdSAh5nLY8h2HwGBV1rlx9XEljF3bMxHcjovw/Wvv7L0wcOreC+/6gZuTwPDP2eXPX9/hXW0sEAY98ATnbhuJAg+q+lH+haWukWXPIP8Am5hl8/dHZf5qh4a00XN2bmVcw25zg/ebsPh1ojvLrOd69qLNx2D94BYCx2CIubnJ61XyTE0iSXPU0yXNZhcQiunAmLjUJXGOfA8htTsdzVdGhY1Y21sWI2pqVAimSog9wQO1DWuXf1q78CI5hhJUY7t3P7URazeDSrIRxnF1OML5qO7fxQpBDyqWPYVNYzzPE4jaR4OKLuDLAT3zSyRI8UKjd87MTsR67etDlugaRcqWGegOM1uH0ZcDajrdgrW1qkMH25p3YhEOMDJ3JJ64HTNU1Vy01lmOBKYLcL1hzwLpSW8c2qSgGO2Uue4yOnzOB8KEeLzPNdRTzpIj3g+sAuuOdSSAR6bGtQu9Dm0TQWtIJI7qNiDL4J35R12PXqax7ie6NxdXtwGQrHGVQR/ZChcAD/fWkuibzbmsByJkE2nDDmZfezG7vZ5j0Zjj3dB+VFvBunjwri7YZP8A21PkOp/ahGJM4rTeDrYSaOqAe0wY/HJ/inmqbZXxCqF3NAe/BbUbonr4rfrXIo+lWGu2httUmyMCQ84+P+tFPD1voGvosd7Eba8UYLQtyhvXFQ1mxA2MiXVctiCMaelWul6TcanOsUCE5PtNjIX/AH5VqmlfRfpE5V43a5B6K1yoH7UdafwemlRARtp1jEOp8UFvyyaV3+K1LwvWMadK55xKvgHSBwxZXtzyhZVjSNAd2QEklj6kgfKjAQJpzNf6hOs1pkGFYnybsncYPUL5nt0oen1LTtEldraY3zuvLIuMKw9P5qDJxLoFuouZY7wcvSFlAGfIHP6Vz1y2XOXwefj8xGdQFfBhTeagLaC1viVinZXHNn7KDHn5ZIrK+KeJXllZYciYjAyfsg9PjUHiLjq61u6JCLBbqOWOJfurQvd3AuJEYF/sgMXOd+5Hp0pjotAa8PYOZ63U7htSMSu8jkuxLDbc+W1dgikmkSJBzO5wB61L1O0trS+khs7xby3XHLOqFA2wJ2O4wdvhVppNqLNDcSD+s49gH7o8/eaamwBciBuNv1ltGsem2cdtGc8o9pvxHuahN41wJWjjd1jHM5VSQo8z5U1LK00gVQWZjgAdzWj2mlnTeH5rOFA91NGQ5/E7DG58hn5CgbrhSAT1MtpdIXMzOJJbmVYokZ5HOFVRkmivTuB5HUPfz+Hn+6iwT8T0+VEejaFb6JBhAHuGGHlI3PoPIVYM1BX69idtXA9490/hyqM2cn2nkG3tcnpU64uYNItvGm3Y7Ig6ufL/AFqFc67aWalYMTzdsfZHvPf4UOzzz6hOZZ3LuenkB5AdhXWBC3XpOBzOyzTajdNcTHLufgB2A9KkSRhEVfPc0/Z2vTak3GHnbH2V2FbgdhMy2TE20YZSixguxAVsnI9MetettB8SXh7R9CsZ4oGFmJFVzy/WJMAlQenMd8Z8sV5c0yITajp6grvJGuFXGNx18z6+tbno2rJGI7G/gklhQkwyxfbj3zjB6jO43BFKPFazYq47czRHCmH13LHoMENlJm41uRlaQq3s2YzkJt9pz37Dp1rHeJ7ZI9R4hghx4aNMFA6DYnHw3HwrSb/UrfSYg1lazTX0inw5pxhYyRnmxuWNZvp1uZrjlmJdpuYOzdWLZyT8TQPh6ld1h/3+3YfnzLEq2AJmcKdDitH4Kn8OCEdlkKn47ig+d0jtEsDZwx3FtNJz3Az4j9BynfGBgkbdzV3wxcckz2+cGQcy/wDkP9/lTvUDfWZer0tL7jbQGY+JCpLJ7SY+8p3x/vyNAkRaNgyMVZdwQcEVvVvZf23oqZUi6iXmUY3Ze+Pcdx8azfXeF38V5rdAJerRjo3qKE0mpBHlt1EIevnI7yFp/Fd/agCTkmA7ts3zFXKccMww1oSf/V/0oNEbIxVlKsNiCMEU8i1s9NbckTat2HeFTcY3b5EUUUQx1OWNV9xevPK0rzPK+diw2x+1VsaZqXHbk9XArLykTkCEBmPUxyaZbiVpFjWMHHsKSQNvXf1r6NC5AAJJ7AVIitItuZyfdtU+No4RiNQPXvWZbHAmon1pZLBiSfBYbhPL31JkuC5NG3DnCNjLbiXVzI08g9i3RivIPNiO/wClCQ05brVprSycvAJWCSH8AOzH4fOhF1COzAdvtNxSerS24P0xru++tuuY4D7P+Z+3y6/KtPubJ7PkR88zIr/MZpfB2habYxwR3E7IBsqFMe/LZ6mjHiq305o43mmMMwXlUIvNzAen71zmt1vmXgAcRtpgKiAR1gFcKjIrRONyFKMfaBwMnyxmoz8uF5WYjGTnz74pU5VXKoSy522xn4VxYGO52z2rw4EaTw9HAWNWVraZxtTsNtuNqs4IQMV9HxPkr2xtkFtbs/fGF99V0UJlcICoJ7uwUfM1MvJfHcKv/bTp6+tMLHUgcS1YwMmWejoi6xp4hyyrMmXxjm33OO3XHwrabG28G+tucAht+uetYnYBre7t3zjDLJk9gN/0Fblp8kdpNb3UkSzBZAxQnHOOuDg5x6ilfiGRjHtLEZh/xDp8baZpl2qDleEE48wSp/assvLU2F464wUckY8s5BrZ7Z01ThiZBjNrJ4igdo3G/wAjis34jtU8FZMsZublf2dhj1z391I/D7SCaz7/AOpdB6vr+fzM04100Wuri7jH9C+USqe3N0YfPB+NRfrFpbXVvNpyToERCwnYMTIB7RGB9nPQUcXenDXtEkshg3VufFt89z+H4jb5Vn9sfBky0atgFSrrnGRjp5j8jT+h9ybT1HEKA5mucO3szBtWhRvqgKmUouBEScDYdN+1FuoaHb69bNd2QHigc0kS/wD5L5jzFYxomsfU5jG3N9Vc7r1I8j6mtD0fXZNOlQxOzQg8ysh3X1FKtVp3Vtyde309jDa2BGCOJS6rw5FM2LmHJGwlTY/P9jQ9PwlMhzbzxyD8L+y38Vudo+n8RyoZgqezzyyRbBgOxHY05Le2iTJYaZpNu0UjciIIwzOf5rBfErF9O3nv7TUVj3nn9tB1CHraSH1Ucw/KlR6VfE4FpPn/ANM1r3EWjR2EplgWNOWQwzRxNzIr4z7J8uox2IqthTIw2a3Gu3ruAmyVmAttw9qUxA+rmMechA/1ohsNLsdFZZ7y4SS4XdVxkKfRepPqavG0aO5+1c3Cg9g+1SLbhjTIPbeJpiP8Rsj5VhZqwwwT9oZXSx7Skl1O/wBeLWemwukDbSSE7sP8zdh6CiXQtDg0WIZIknO7NjvRhpHDkH1FLi8YW9vjMcKeySKXcWejPlI/Ejbswcn9aVW64NmtBgfH/sPqFaNk8mU31ojJGcVIu7ybWJ0OTlY1Qk9BgUuPSLiG6WN+WSBiJFIG0g9fLyIq8SKx0yJrhhHJIG2iU+yhO/xoN7FB45MPNi8FeTKiz0eVoyxHKn+I22aW1tbwnBYMfMmk6jrU16+A/wAF6D3VFiVm3NR6jy0uiseWnjZVWMZYgD1pua55xyJsnc9zUXJY5JJNLUV9TxPlK1gcmKVc0QcRa3DxDc2k0WlWenCC3jtylouFkKjHOfU1SItPquKqawWDHqJsD2ljcWwtn09mYJ4ltG/MRnG5Gcd+labw/eRyadFPJH46yQ8gZyVKsNubY9dunrQlxHpyRafw9cScwja1EbFRk7AMP1qz4QuPG06a2yD4DhwR5MP5BpdqALK908Ok3X6PI5b9XmldY7FFMMhPRtug+BFTdateGk8SF7Qyq2xcs2T69aHtHvlh4Y0u1E4t4p2PiTEEhcuQSQPL9quxw4beeaXXJgulWuGM0TZ+tA7qsfv/AC/OuQuAW5nZiPYDvj+TDKkAACjPzAbUtChsM6jpcrSW0bYliY5aMHvnuM7eY9aDOLNCDltWtF/pvvOg+6fxe49/X31raag2uajfSPaRW1i1u0SQRqAscQU4B8z60F2LlYwGHMjDcEbEU00t9g5PUf8AfaE7AekzGKIlgFG9XularJYHwnBaInde6+7+KsNc4Z+q813ZKWtTuyDcxfyv6VDsWt5IjFdhFZc8k2NxnGxx9oD8t6aNati56y6oRDjh/U4be4LGZRbXMZiMnZDsQT5bjB8s0ZLrOpRQeAlii37IIPrsQwzRdgANg2NuYdRWPNZXumt42MRNuHT2o3FW+n62/hiH63c2qfhSRuT8jtSrUaQOdw5hSqe001LG2MEWmPKi3BYSSLzfYwDgZ896sV4JuMBoV8VeuVHN+lAulEWqc8UhYHfIPMDRZY66kFtJkyC5ypQo+Fx3BHn/ABSu9LU/QYVUjSyHDV7ERi3wwbmzyEHPy6U3JoN0JIPFQ+FzKpyD9nPSlpxXP4CFbu58TfmBbYDtiq7UeILqWM5uJmz0OaGUXE84hYLAdIQXsdzqtxcRWzoZIE5xCWwzjvyjvio1stvolmt/qUYku5gfqlm46/53Hl6VTQXn9sSR3NpMYdRjPM0YOGDea+YP+hp6XT7q8uZLzUZuTu80vshQPyHuqnl7RtY4H+fwyqsehj17qkq6LDuQ3jco5dtiDn9BVZDdTByc5yCMYBGCMdDULV9fs7qWKCzDyWltnlYDHiN3Pu/1qC+sznaNEjHuyaIShtvTGY00/C8wltol7nHvq1ihGB5UA/2leP8A/EOPccU/Dql9EcrdS/Fsj86q+mY94UDPKgWnUQ0oLTqivpU+VTqLTwSkqtPxjevEywE1fX9JOpcH2ZjXLw2sVxHjvhBkfLNDfD+vtJPZ2T29sq8ngLNGnK5G5AbGzbnqd+m9HnBN3FrPC1qgdfrOnjwZFJ6gfZ+a4+RrL9YthpOvXkUH2bac8npg5ApLpxvL0v1BM3CkL9ZrGg6rbQwSaXfsY4WYyQzEZEZPUH0PXPY++ii30u8mjt4zeCayhJMQMoMaA9cVnsuG5JV+8A4+O9TIrCG6QSqBg9R5Gll9GTuBxn4zzNaRuGJpVzHbiwms9OK3E8w5ZpV+yq9wD69KF5dJksW5/DDx4K4cdCRjceYq54MmS0cW7ElnICLjrn9v5o1vdPgvoS0AAkxhlPf0NKDedM5Q8g94xqX3mWRq9u42OD37GqvUuFIL7M9iVhnO5iOyN7vI/lRnc6Mquy+I6xjPsYyUb3eRP871RyrLZSlJBhh8j60dXfk5Q8woVYgvZ6nqOgMbKaLmgzlracez6kHt7xtV60PC+tWSC2Eum6nk5EjAxP7umKs+e2vovBuoklTybqPce1VN/wAHtymXTpPFTqYX+2Pcehq5sRjlvSfcdD+fM3Ss9pRzW91pF20JcxyLg5jbZgehzVhba5dxgc/JIB+IYP5VVeC0TsjqVdTgqRgg+6nkWiGUMPVzNkXENNBvJ9WlkiTT3lbkY5RjhSBnPT0xj1qJPrEauUkgmVh1DYzVZpGsXejytJayuhZWUgHAORimDPLJMZXbncnJL+1n35oLyfWSRxCFBlg9xbXJz/Uj364/iptpp9jeOvjXfi4+7LMw/WnNMj03Ux4UsHgTY+1EcfHHQ0jV9Cm0eWMM6ywSjMcq9GH81mxGducGWqZWbaeDC3TdD0pAC1jHIPMSZ/U1X8UW+jxRxixRI7rn9pI2yAuO/bNCyKOmKfjQCsPJKtuLGMEr5nyJ3NOhc10LmnAuBVmMICzzCopxRXwGKcRa+gkz5QIpV7U+i0hRin0FUJmiiTLDULvTZTLZ3MtvIRgtG2CR5Hzpt3aVnkdi7uSzMxyST3pCrUuztmubiKFesjhfmaxOB6pqBNERcWVqD1EKZ/8ApFTNJn8Ofwz9iTb49qYusBuVfsjYUzG3KwI6jpSVhuU5m1XGDDWxvJdPuo7iCQrMpDBhtg5oz0rV2niZ3lLXA9oknPMPM1npk8SNJB94A1YafqJgu4pgAoUgFR0I6Hr50l1FAcZxzGeOIc6hEl5F48YAnUbj8Q/mhO/tBeIRsJOx86t5r97W5dfwnGCOnn7qq7icPMzjYNvih6VZOkJpfsekGgzwyFWBDKcEHtVnZX5Qjek6tbiRRcKPaGzeo86rY2KkUacWLmHoMHiEt5p9nr0X9UCO5Awsyjceh8xQbfabPplwYJ1ww3DDow8xV/Z3ZRutXM8EOsWZhlwGG6P3Q+dYra1Jwf0wwViwZHWASinkWly2slrM8Mq4kQ4IpSrRRb2kKsXAWjdXRirqcgjsas7nUbm+jjjncMqHIAUDfzqBGtSEXpWDkHmbrWpIYjmLjTNSFWkINsU8BvWLNClEv9H0e1u7K4lluE5+XG3913yc+6qaRBG7Krq4B2Zc4PzrqSMiuqsQHHKwHcZzik1gAQSSZdVIJJM//9k=" />
+<link rel="apple-touch-icon" href="data:image/jpeg;base64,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" />
+<style>
+  :root {
+    --cobalt-deep: #1E38B8;
+    --cobalt: #3153D8;
+    --cobalt-soft: #4F72EE;
+    --lavender: #9B7CEB;
+    --lavender-soft: #C9A9F5;
+    --blush: #E4B2F2;
+    --ice-bg: #F5F7FF;
+    --card-white: #FFFFFF;
+    --ink: #1C2340;
+    --ink-soft: #5D6788;
+    --ink-muted: #8892B0;
+    --border-soft: #E5E9F8;
+    --ok-bg: #DCFCE7;
+    --ok-tx: #166534;
+    --warn-bg: #FEF3C7;
+    --warn-tx: #92400E;
+    --miss-bg: #FEE2E2;
+    --miss-tx: #991B1B;
+    --info-bg: #E0E7FF;
+    --info-tx: #3730A3;
+    --glass-bg: rgba(255, 255, 255, 0.17);
+    --glass-border: rgba(255, 255, 255, 0.32);
+    --nav-h: 74px;
+    --safe-b: env(safe-area-inset-bottom, 0px);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    font-family: var(--font);
+    background: #EAEEFC;
+    color: var(--ink);
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  /* App container */
+  .app-shell {
+    max-width: 480px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: var(--ice-bg);
+    position: relative;
+    padding-bottom: calc(var(--nav-h) + var(--safe-b) + 22px);
+    box-shadow: 0 12px 44px rgba(30, 56, 184, 0.12);
+    overflow-x: hidden;
+  }
+
+  /* Splash Screen */
+  .splash {
+    position: fixed; inset: 0; z-index: 900;
+    background: linear-gradient(155deg, #2440C8 0%, #4A66E8 48%, #9B7CEB 80%, #DFB2F5 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 28px; text-align: center; color: #fff;
+    transition: opacity 0.32s ease, visibility 0.32s ease;
+  }
+  .splash.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+  .splash-card {
+    max-width: 340px; width: 100%;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-radius: 30px; padding: 30px 24px 26px;
+    box-shadow: 0 20px 50px rgba(17, 30, 108, 0.28);
+  }
+  .splash-logo {
+    width: 112px; height: 112px; border-radius: 28px; object-fit: cover;
+    box-shadow: 0 12px 30px rgba(20, 34, 120, 0.38);
+    border: 3px solid rgba(255,255,255,0.6);
+    margin-bottom: 18px;
+  }
+  .splash h1 { margin: 0 0 6px; font-size: 28px; font-weight: 800; letter-spacing: -0.4px; }
+  .splash .tagline { margin: 0 0 14px; font-size: 14px; opacity: 0.94; font-weight: 500; }
+  .splash .privacy-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11.5px; font-weight: 600;
+    background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.34);
+    padding: 6px 12px; border-radius: 999px; margin-bottom: 22px;
+  }
+  .splash-btn {
+    width: 100%; border: none; border-radius: 16px;
+    padding: 14px 18px; font-size: 15px; font-weight: 700;
+    color: var(--cobalt-deep); background: #fff;
+    box-shadow: 0 8px 22px rgba(18, 34, 114, 0.26);
+    cursor: pointer;
+  }
+  .splash-btn:active { transform: scale(0.98); }
+
+  /* Screen visibility */
+  .screen { display: none; }
+  .screen.active { display: block; }
+
+  /* TODAY TAB — Signature Dribbble Wave Glass */
+  .today-top {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F4F6FF 100%);
+    padding: 16px 18px 8px;
+  }
+  .brand-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    margin-bottom: 12px;
+  }
+  .brand-left { display: flex; align-items: center; gap: 10px; }
+  .brand-avatar {
+    width: 42px; height: 42px; border-radius: 14px; object-fit: cover;
+    box-shadow: 0 4px 12px rgba(49, 83, 216, 0.24);
+    border: 2px solid #fff;
+  }
+  .brand-title { font-size: 18px; font-weight: 800; color: var(--ink); line-height: 1.15; }
+  .brand-sub { font-size: 11.5px; color: var(--ink-soft); font-weight: 500; }
+
+  .offline-badge {
+    font-size: 10.5px; font-weight: 700; color: var(--cobalt);
+    background: #E9EEFF; border: 1px solid #D5DFFD;
+    padding: 5px 10px; border-radius: 999px; white-space: nowrap;
+  }
+
+  .day-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    background: #FFFFFF; border: 1px solid var(--border-soft);
+    border-radius: 16px; padding: 7px 10px; margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(49, 83, 216, 0.06);
+  }
+  .day-nav button {
+    border: none; background: #EFF2FF; color: var(--cobalt-deep);
+    width: 32px; height: 32px; border-radius: 10px; font-size: 16px; font-weight: 700;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  }
+  .day-nav button:active { transform: scale(0.94); }
+  .day-nav-mid { text-align: center; flex: 1; padding: 0 6px; }
+  .day-nav-date { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+  .day-nav-slot { font-size: 11px; color: var(--cobalt); font-weight: 600; margin-top: 1px; }
+
+  .ring-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 2px 4px 10px;
+  }
+  .ring-legend { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .ring-item { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-soft); font-weight: 600; }
+  .ring-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .ring-item strong { color: var(--ink); margin-left: auto; font-size: 12.5px; }
+  .ring-wrap { position: relative; width: 122px; height: 122px; flex-shrink: 0; }
+  .ring-center {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+  }
+  .ring-pct { font-size: 22px; font-weight: 800; color: var(--cobalt-deep); line-height: 1; }
+  .ring-lbl { font-size: 10px; font-weight: 700; color: var(--ink-muted); margin-top: 3px; text-transform: uppercase; letter-spacing: 0.4px; }
+
+  .wave-sep { display: block; width: 100%; height: 42px; margin-bottom: -1px; }
+  .today-wave-body {
+    background: linear-gradient(168deg, #A386EF 0%, #6576EB 36%, #3153D8 72%, #1E38B8 100%);
+    padding: 6px 16px 26px;
+    min-height: 520px;
+    color: #fff;
+  }
+  .wave-sec-hdr {
+    display: flex; align-items: center; justify-content: space-between;
+    margin: 4px 2px 12px;
+  }
+  .wave-sec-hdr h2 { margin: 0; font-size: 15.5px; font-weight: 800; color: #fff; letter-spacing: 0.1px; }
+  .wave-sec-hdr span { font-size: 11.5px; color: rgba(255,255,255,0.88); font-weight: 600; }
+
+  /* Frosted Glass Cards on Today */
+  .glass-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px; padding: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 24px rgba(20, 35, 118, 0.16);
+  }
+  .gc-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+  .gc-icon {
+    width: 38px; height: 38px; border-radius: 13px;
+    background: rgba(255,255,255,0.22); border: 1px solid rgba(255,255,255,0.35);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .gc-meta { flex: 1; min-width: 0; }
+  .gc-title { font-size: 14.5px; font-weight: 700; color: #fff; line-height: 1.25; }
+  .gc-sub { font-size: 11.5px; color: rgba(255,255,255,0.86); margin-top: 2px; line-height: 1.35; }
+  .gc-badge {
+    font-size: 10.5px; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+    background: rgba(255,255,255,0.22); color: #fff; white-space: nowrap;
+  }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; }
+  .g-pill {
+    flex: 1; min-width: 66px; border: 1px solid rgba(255,255,255,0.34);
+    background: rgba(255,255,255,0.12); color: #fff;
+    padding: 8px 8px; border-radius: 12px; font-size: 12px; font-weight: 700;
+    cursor: pointer; text-align: center; transition: all 0.15s ease;
+  }
+  .g-pill.active-ok { background: #FFFFFF; color: #166534; border-color: #FFFFFF; box-shadow: 0 4px 12px rgba(0,0,0,0.14); }
+  .g-pill.active-warn { background: #FEF3C7; color: #92400E; border-color: #FDE68A; }
+  .g-pill.active-info { background: #E0E7FF; color: #312E81; border-color: #C7D2FE; }
+  .g-pill.active-miss { background: #FEE2E2; color: #991B1B; border-color: #FECACA; }
+
+  .g-inline {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px;
+  }
+  .g-field label {
+    display: block; font-size: 10.5px; font-weight: 600; color: rgba(255,255,255,0.85);
+    margin-bottom: 4px;
+  }
+  .g-input {
+    width: 100%; border-radius: 11px; border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.18); color: #fff;
+    padding: 8px 10px; font-size: 13px; font-family: var(--font); outline: none;
+  }
+  .g-input::placeholder { color: rgba(255,255,255,0.68); }
+
+  /* Water mug bubbles */
+  .mug-row { display: flex; align-items: center; gap: 7px; margin-top: 10px; }
+  .mug-btn {
+    flex: 1; height: 36px; border-radius: 11px;
+    border: 1px solid rgba(255,255,255,0.38);
+    background: rgba(255,255,255,0.12); color: #fff;
+    font-size: 12px; font-weight: 800; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .mug-btn.filled { background: #FFFFFF; color: var(--cobalt-deep); border-color: #fff; }
+  .mug-stat { font-size: 11.5px; font-weight: 700; color: rgba(255,255,255,0.92); margin-top: 7px; display: flex; justify-content: space-between; }
+
+  /* Timer strip inside Closing Reset */
+  .timer-strip {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    margin-top: 10px; padding: 8px 10px; border-radius: 12px;
+    background: rgba(15, 25, 86, 0.24); border: 1px solid rgba(255,255,255,0.22);
+  }
+  .timer-val { font-size: 16px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: 0.5px; }
+  .timer-btns { display: flex; gap: 6px; }
+  .mini-g-btn {
+    border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.2);
+    color: #fff; padding: 5px 10px; border-radius: 9px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+  .mini-g-btn.solid { background: #fff; color: var(--cobalt-deep); border-color: #fff; }
+
+  /* Expandable Mental Grounding + Reference Drawers */
+  .expand-toggle {
+    width: 100%; margin-top: 10px; border: 1px dashed rgba(255,255,255,0.42);
+    background: rgba(255,255,255,0.1); color: #fff;
+    padding: 8px 10px; border-radius: 12px; font-size: 12px; font-weight: 700;
+    cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+  }
+  .expand-box { display: none; margin-top: 10px; }
+  .expand-box.open { display: block; }
+
+  .mental-panel {
+    background: #FFFFFF; color: var(--ink); border-radius: 16px; padding: 13px;
+    margin-top: 10px; box-shadow: 0 8px 20px rgba(17, 29, 98, 0.2);
+  }
+
+  /* HYBRID CLEAN HEADER (Progress, Labs & Play, Money & Travel) */
+  .clean-hdr {
+    background: linear-gradient(145deg, #2743C9 0%, #4E6CEB 58%, #9D7FED 100%);
+    color: #fff; padding: 18px 18px 34px; position: relative;
+  }
+  .clean-hdr-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .clean-hdr h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.2px; }
+  .clean-hdr p { margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.9); }
+  .clean-wave {
+    position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 26px; display: block;
+  }
+  .clean-body { padding: 12px 15px 24px; }
+
+  /* White Cards on Clean Tabs */
+  .card {
+    background: var(--card-white); border: 1px solid var(--border-soft);
+    border-radius: 18px; padding: 14px; margin-bottom: 12px;
+    box-shadow: 0 4px 16px rgba(42, 67, 180, 0.05);
+  }
+  .card-hdr {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    margin-bottom: 10px;
+  }
+  .card-title { font-size: 14.5px; font-weight: 800; color: var(--ink); margin: 0; }
+  .card-sub { font-size: 11.5px; color: var(--ink-soft); margin: 2px 0 0; }
+
+  /* Segmented Tabs */
+  .seg-bar {
+    display: flex; gap: 6px; background: #EAEFFF; padding: 4px; border-radius: 14px;
+    margin-bottom: 12px; overflow-x: auto;
+  }
+  .seg-btn {
+    flex: 1; white-space: nowrap; border: none; background: transparent;
+    color: var(--ink-soft); font-size: 12px; font-weight: 700;
+    padding: 8px 10px; border-radius: 10px; cursor: pointer;
+  }
+  .seg-btn.active {
+    background: #FFFFFF; color: var(--cobalt-deep);
+    box-shadow: 0 2px 8px rgba(39, 67, 201, 0.14);
+  }
+
+  /* KPI Grid */
+  .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+  .kpi-box {
+    background: #FFFFFF; border: 1px solid var(--border-soft);
+    border-radius: 16px; padding: 12px;
+    box-shadow: 0 3px 12px rgba(42, 67, 180, 0.05);
+  }
+  .kpi-lbl { font-size: 10.5px; font-weight: 700; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.4px; }
+  .kpi-val { font-size: 20px; font-weight: 800; color: var(--cobalt-deep); margin: 4px 0 2px; }
+  .kpi-note { font-size: 11px; color: var(--ink-soft); }
+
+  /* Form controls on light cards */
+  .f-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .f-row { margin-bottom: 9px; }
+  .f-lbl { display: block; font-size: 11px; font-weight: 700; color: var(--ink-soft); margin-bottom: 4px; }
+  .f-in, .f-sel, .f-ta {
+    width: 100%; border: 1px solid #D6DDF5; border-radius: 11px;
+    background: #F9FAFF; color: var(--ink); font-family: var(--font);
+    font-size: 13px; padding: 9px 10px; outline: none;
+  }
+  .f-in:focus, .f-sel:focus, .f-ta:focus { border-color: var(--cobalt); background: #fff; }
+  .f-ta { min-height: 62px; resize: vertical; }
+
+  .btn-primary {
+    border: none; border-radius: 12px; padding: 10px 14px;
+    background: linear-gradient(135deg, var(--cobalt) 0%, var(--lavender) 100%);
+    color: #fff; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    box-shadow: 0 4px 12px rgba(49, 83, 216, 0.24);
+  }
+  .btn-primary:active { transform: scale(0.98); }
+  .btn-soft {
+    border: 1px solid #D4DCF8; border-radius: 11px; padding: 8px 12px;
+    background: #F1F4FF; color: var(--cobalt-deep); font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .btn-danger {
+    border: 1px solid #FECACA; border-radius: 11px; padding: 8px 12px;
+    background: #FEF2F2; color: #B91C1C; font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .btn-xs { padding: 5px 9px; font-size: 11px; border-radius: 8px; }
+
+  /* Progress Bars */
+  .bar-track { width: 100%; height: 8px; border-radius: 999px; background: #E9EEFF; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--cobalt) 0%, var(--lavender) 100%); transition: width 0.25s ease; }
+  .bar-fill.over { background: linear-gradient(90deg, #EF4444 0%, #F97316 100%); }
+  .bar-fill.ok { background: linear-gradient(90deg, #10B981 0%, #34D399 100%); }
+
+  /* Chips & Badges */
+  .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .chip {
+    border: 1px solid #D8DFF7; background: #F5F7FF; color: var(--ink-soft);
+    padding: 5px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+  .chip.active { background: var(--cobalt); color: #fff; border-color: var(--cobalt); }
+
+  .badge {
+    display: inline-block; font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+  }
+  .b-ok { background: var(--ok-bg); color: var(--ok-tx); }
+  .b-warn { background: var(--warn-bg); color: var(--warn-tx); }
+  .b-miss { background: var(--miss-bg); color: var(--miss-tx); }
+  .b-info { background: var(--info-bg); color: var(--info-tx); }
+  .b-gray { background: #ECEFF7; color: #525D7A; }
+
+  /* History List Items */
+  .entry-item {
+    border: 1px solid var(--border-soft); border-radius: 14px; padding: 11px 12px;
+    background: #FAFBFD; margin-bottom: 8px;
+  }
+  .entry-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
+  .entry-title { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+  .entry-date { font-size: 11px; color: var(--ink-muted); font-weight: 600; }
+  .entry-body { font-size: 12.2px; color: var(--ink-soft); line-height: 1.45; }
+  .entry-body p { margin: 3px 0; }
+  .entry-del {
+    border: none; background: transparent; color: #94A3B8; font-size: 14px;
+    cursor: pointer; padding: 2px 5px; line-height: 1;
+  }
+  .entry-del:hover { color: #DC2626; }
+
+  .empty-state {
+    text-align: center; padding: 18px 12px; color: var(--ink-muted);
+    font-size: 12.5px; border: 1px dashed #D3DBF5; border-radius: 14px; background: #FAFBFD;
+  }
+
+  /* 28-Day Grid */
+  .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+  .cal-dow { text-align: center; font-size: 10px; font-weight: 700; color: var(--ink-muted); padding-bottom: 3px; }
+  .cal-cell {
+    border: 1px solid #DFE5FA; border-radius: 10px; padding: 6px 2px;
+    text-align: center; cursor: pointer; background: #F8FAFF;
+  }
+  .cal-cell.sel { border: 2px solid var(--cobalt); }
+  .cal-cell.st-full { background: #DCFCE7; border-color: #86EFAC; }
+  .cal-cell.st-part { background: #FEF3C7; border-color: #FCD34D; }
+  .cal-cell.st-rest { background: #E0E7FF; border-color: #A5B4FC; }
+  .cal-cell.st-miss { background: #FEE2E2; border-color: #FCA5A5; }
+  .cal-dnum { font-size: 11px; font-weight: 800; color: var(--ink); }
+  .cal-dsub { font-size: 9px; color: var(--ink-soft); margin-top: 1px; }
+
+  /* Budget rows */
+  .bud-cat {
+    padding: 10px 0; border-bottom: 1px solid #EEF1FA;
+  }
+  .bud-cat:last-child { border-bottom: none; }
+  .bud-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+  .bud-name { font-size: 13px; font-weight: 700; color: var(--ink); }
+  .bud-nums { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--ink-soft); }
+  .bud-plan-in {
+    width: 78px; border: 1px solid #D5DCF5; border-radius: 8px; padding: 4px 6px;
+    font-size: 12px; font-weight: 700; color: var(--cobalt-deep); text-align: right; background: #F8FAFF;
+  }
+
+  /* Bottom Navigation Bar (Sculpted Cobalt with Raised +) */
+  .bottom-nav-wrap {
+    position: fixed; left: 50%; transform: translateX(-50%);
+    bottom: 0; width: 100%; max-width: 480px; z-index: 500;
+    padding-bottom: var(--safe-b);
+    background: linear-gradient(180deg, rgba(245,247,255,0) 0%, rgba(245,247,255,0.92) 32%);
+    pointer-events: none;
+  }
+  .bottom-nav {
+    pointer-events: auto;
+    margin: 0 10px 8px;
+    height: 64px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #1E38B8 0%, #3454DA 60%, #5B6BE8 100%);
+    display: grid; grid-template-columns: 1fr 1fr 68px 1fr 1fr;
+    align-items: center;
+    box-shadow: 0 10px 28px rgba(24, 45, 148, 0.34);
+    position: relative;
+  }
+  .nav-btn {
+    border: none; background: transparent; color: rgba(255,255,255,0.72);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 3px; font-size: 10.5px; font-weight: 700; cursor: pointer; padding: 6px 2px;
+  }
+  .nav-btn.active { color: #FFFFFF; }
+  .nav-btn svg { width: 21px; height: 21px; }
+  .fab-slot { display: flex; align-items: center; justify-content: center; position: relative; }
+  .fab-btn {
+    width: 54px; height: 54px; border-radius: 50%; border: 4px solid var(--ice-bg);
+    background: linear-gradient(145deg, #B595F7 0%, #5E79F4 55%, #2A49D1 100%);
+    color: #fff; font-size: 28px; font-weight: 400; line-height: 1;
+    display: flex; align-items: center; justify-content: center;
+    transform: translateY(-16px); cursor: pointer;
+    box-shadow: 0 10px 22px rgba(42, 73, 209, 0.42);
+  }
+  .fab-btn:active { transform: translateY(-16px) scale(0.94); }
+
+  /* Modal / Bottom Sheet */
+  .modal-bg {
+    position: fixed; inset: 0; z-index: 800;
+    background: rgba(18, 25, 64, 0.54);
+    display: none; align-items: flex-end; justify-content: center;
+  }
+  .modal-bg.open { display: flex; }
+  .sheet {
+    width: 100%; max-width: 480px; max-height: 86vh; overflow-y: auto;
+    background: #FFFFFF; border-radius: 26px 26px 0 0; padding: 18px 18px calc(22px + var(--safe-b));
+    box-shadow: 0 -10px 36px rgba(17, 29, 98, 0.25);
+  }
+  .sheet-handle { width: 42px; height: 4px; border-radius: 99px; background: #D7DEF5; margin: 0 auto 14px; }
+  .sheet-title { font-size: 17px; font-weight: 800; margin: 0 0 4px; color: var(--ink); }
+  .sheet-sub { font-size: 12px; color: var(--ink-soft); margin: 0 0 14px; }
+
+  .quick-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .quick-tile {
+    border: 1px solid var(--border-soft); border-radius: 16px; padding: 13px 12px;
+    background: #F7F9FF; text-align: left; cursor: pointer;
+  }
+  .quick-tile:active { background: #E9EEFF; }
+  .quick-tile strong { display: block; font-size: 13px; color: var(--ink); margin-bottom: 2px; }
+  .quick-tile span { font-size: 11px; color: var(--ink-soft); }
+
+  /* Toast */
+  .toast {
+    position: fixed; left: 50%; bottom: calc(var(--nav-h) + var(--safe-b) + 18px);
+    transform: translateX(-50%) translateY(20px); opacity: 0; pointer-events: none;
+    background: #1C2554; color: #fff; padding: 10px 16px; border-radius: 999px;
+    font-size: 12.5px; font-weight: 600; z-index: 950;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.24); transition: all 0.25s ease;
+    max-width: 90%; text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Reference table */
+  .ref-list { font-size: 12px; line-height: 1.48; color: var(--ink-soft); }
+  .ref-row { padding: 7px 0; border-bottom: 1px solid #EEF1FA; }
+  .ref-row:last-child { border-bottom: none; }
+  .ref-row strong { color: var(--ink); }
+
+  .row-between { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .mt-8 { margin-top: 8px; }
+  .mt-12 { margin-top: 12px; }
+</style>
+</head>
+<body>
+
+<!-- First-open Splash Screen -->
+<div id="splash" class="splash hidden">
+  <div class="splash-card">
+    <img class="splash-logo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCADAAMADASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABgIDBAUHAQgA/8QARBAAAgEDAgQDBAkBBgUCBwAAAQIDAAQRBSEGEjFBE1FhInGBkQcUMkJSobHB0SMVQ1Ni4fAWJCUzcnOCRGOSorLS8f/EABsBAAIDAQEBAAAAAAAAAAAAAAQFAQIDBgAH/8QAMBEAAgIBAwIFAwMEAwEAAAAAAQIAAxEEEiExQQUTIlFhcZHwMoGxFCOh8VLB0eH/2gAMAwEAAhEDEQA/APMOa+r6vq+xTnRO4pQrgFLUVMmKQU8gpCinlqRKMYtaeQZptR6U8gq0zjq9KeWkJTyrUiVMUoqQgppFzUhR2rQCVMcTcVJQU1GtSoomkdURSzsQqqoyST0AqwEpOoKkqKSYWikZHUq6EqwIwQR1BFOIKuJUxxBvTw2pCLTwWriUMUtOrSFFOBauJSLFdFfYpQFexPT5RvTgpIFOAbVUyRMKroFcpQGaXYjTMUBilikgU4oxU4kExa0/EvOQKaUVIg9lwanEoTCfSeD73VdL1LUYIi9vpyI87AZChmCj9apZYTE5B7VqXCP0warw1wrqujQzJyXEarATEhMR5sMem+Vz9rO9ZvfXD3ty8znmdzknAH6UPS1xdhYMDtLPswNsjoM0T6fwTrV9Gsi2ngxNuGnYJke47/lVFZSva3UM0QUyxOHUEZGQcjbvWgxcY8SXoBh0qMsfvLbu2fmaJbcOkGcntK1fo81Mf31nny8Rv/1rj8C6xEPZhhl9I5hn5HFEUOo8ZTpyG3mSPm5uVbZQM4x5eVXOl2HGepOVh029uQPtctsCB7zjFZNcyDLMPvKeozNLjSrzTzi7tZoD5yIQPn0pdsvLIhJKgEHmAyR6itZludX0aQW+p6dJAzf3c0ZUMPccg01Lw1oWuKTHGdNu26PEP6ZPqnT5YqRqxjLDj3HMttMzR0UyMUD+Hnbn3b4+tLEZCI2Vw2dgdxjzHar3XOFtQ0Bw11GHt22S5iPNG3x7H0OKrJ40E8hiyYeY8mV5SR22ycfM0bW6uAVORKEEdYwq4pwDJqfqVjbWlwyWl9HeQDAWVUZCfZBPsncAEkeuDTEcWSK0VgRkShHacSMntTnhkUScP8PS6tfWltGpZ55UjAHqQKsOMOF30LXdTs+TCwTuq/8AjnK/kRWP9VX5nlZ56z3lnbu7QMApYWnHj5Sa4BRGcyAJwCl4r5RvTnLVSZYCYPy0sCuYpQGaBh8Wi8zAZAycZPQe+tsuPoy4b0KCNLlb3UZSgZrhZvDibI6qF+75ZJrE1XNTYFnm5IEMr52WNST8hVWUkg5mVilsYOIcalZcG2OQqTtIP7uK5Ln+B86GblreeTksrDwkJwoLGR2/36CjLgT6JtV4u1KKzVfDdhzFM7qvmx6KPmfSt2tvoT0LhuEwTavyXeMM0MSnf1JJJ+YoO7xCihthOT95ZKWIyOZ5w03gzUbvlabltYz/AIm7H/2j98UY6ZwPpkABmEl1J/8AMOF+QrQNS4CvdNkElvMl5ZM3KJkGChPQMO2fMZBop4f4LcWzrdvGkEhVn51HUdMHHN36bA1R9eu3eG4mFj7DgwP0PhkyQ3Emn6fGIrZQ0vhIoKAsAD5nc0UwcM3kwjYRKnmWOM/Cjqzbh3RownhtcY7KfDT8v5qQ/H2n2J5LeCyiHT2Y+c/Peldmtuc/20/Pz4mStu/MwZj4Oa4msoFYqZSFlJHTc5x8B86LdU1l9Pto7DTI1t7S39heVcZI65Pc1RX/ANI4WeC4TnlEThioTGR3HXyzVpbaxc2yPPZRwappNywnijm3WOUdGHkR0K+lCWi19ptH0HzC6TtBA4/aSJbJ57C1h1tonN/kraOuZETG0p/Dv07ms+fhq3M0ilGikjYo3JsCQcHajm1aeKWfW9YmJZm52Z/tSt2VR+XpUnSr/TtTRhqFtyM7FjIvmTmoqtenJHI746ftCQoYiZ6NMnsYZFKrcWzjDxsvMpHqKA+I+C4oBJqGn+J9SXJlgHtPD6jPVfzHrXpKfho2qC702QXEK7kKcEDuD33G1CWq6X4krTwQiAEkGIdBnsPhtg0ZpfE8NuU/nyIQdJvGDPNaQ+K7BQ564AGTj/8AlO2oUSqWBK53AOM0acX8NNpMy3tgjJZyndUJHhMeoHkD2+VI17hm3t9Nj1DTQfBAVnTOfZI2YH9RXTJrK3Cn/lFz6R1z8TTfoh1fheDULaJtPmg1OQ8kVxNMJV5j2Gw5SemcfGrT6X9V4ZN09vPYS3OqxoA8sMvhcm2yscHmPw286wTTdVksJ4pUYh4nVwR2IOamcQ8QSa3ql9eMSTczPJv5EkilbeE51gv3HGPc/mPiWGoIp8vA+0p7wxtK5jUqhOwJyR8cVGC06QWOa6Fp+DgYgu2JVd6cC0pUzToSqFpIWYv/AMNX2fZETe6QVJg4SvpD7TQIPV8/oKtkucGpcd4R0NCEkTcMZHs+DLdCDdXbSf5Ihyj5mii0srXSkC2kMcfMASUPMxB82659KrIpC4Uk9TjH70SaFoF7rRC28A8NOZnnJOMdt+m3pvvQ1jkfqPE8T7zV/o7uhpPBz3tvtfX9y0ZfODhSFUZ7dSf/AHVeQ8J69qfEb6VdxNb3EftzPKf6cUfeQt0K+o61VcIaRDb6VLpN3KeR5DLbyy+yrOQAyemcAj1zRJqOocQ/2ONDllZrVcITj+o6DpGW7qPKuftyLGKEZPc+3bH09potgYASdDeaNFqo03RhJLYLH4ElzK2Tcv3kA7DPTHlms8u+KZrjKoxfG3Menyq01W7h4M0x57iRTq1whW2tlOSpIxzt5Adfhis4sEuZcBMgYorR0KQX6j3Pf3MztrBILQu1GBrGW5ttYmuBqSJlbZFBCMQpHOT0GCdhv0pFlrhtdLurAW0DNcOreO65dQM7A9s5oN1PijS9Nlcz3L3t5n2khPNv6t0/Wh65+kPUJSRaW9vbJ2yPEb5nb8qYJpGdQGGf8CTuA/SJpeJ5URXnBVVbCnPs98dO5O37Uzbf2jYSNJZX1zbM3XwpCufeO9ZW3F+uSnJ1KZfRMKPyFS7bjDW4SP8AqDuPKRVYfmKI/o3xjiVDTTvrepS3Kz3d3PcSL0aZyxA9M9KMdM4jEZihkXKlVLNzBu3mOh9D086ybTPpA52EepWqlT1lg2I96n9jRfDJBd24uLOZZYX+8h/I+XuNC36bjDriFVOO827RL6W2bxbRzlftJ6Y3yKudQ06DXLSS8tVEdwozLCOx8x6Vi3DnEcmlSmNuZkbb7RGB5e6tS07Wfq7RXMLAq4yR2K9xiua1mlep9y9ff3jnTEHiUWq6JbzJcWzYlglXlcquAfUeRz+YoF0exbT2u9GvBzrHkKT0eNuv65+Nbbd6BLMfrJkjtYpfaWOTdjn0oI4o0OWzuba9IRhkxmSL7JB6A+Va6PWgjy89f5m91CtyJ531CyfT764tnzzQyMnvwa+srY3M6RjlyxwOZgB8ztRFxxb+FxBOwG0yJJ8SMH9KHoso2a7aqw2VBvcTl7atjlfaaFrf0dS6Xw1YagZbYyOHMoEy43OVwc4bbyrPTHysatbnW7m6sLWzdyYbbn5AT05jk1WjJNZaZbUUi1snJ/mS4Un0jE6o9KWAa6q04FrYtPBZl0eiakxwLKcn/wAav9M4V1mWOSI20UUc3LzNNy8wwcjB3I9cdaMrO3YkeyaNeHtAk1K6ggUHMsiovc7nFLLtXtHMoCTwIJaDwFbW7IbqR7qTtGvsp8up/Ktd0zh610yyjutTxHFjMNpGAC/w7D1/Wo5sv7BuJYvBU3ETlcsMgEHHTvUG91VULz3MrPLkFnZug/nypTY73ng8TNs5wYnX7lLtHefljhQZEY6KKC7riXWoV8K01a8ithsqLKdvn+1L1viF9R/oJ7FlE7NGrKvPv3ZgNzgD0HagzXeJ4dJTlULLesPYjPRB5t/FMNPpfSAwzJRdnQyXe3Vvpoa+1W5eSaTcBm55ZT6Z/U7UI6rxZd6vmEM1rYb/ANGE+0w/zN3/AEqlee41e+ElxcKZpWAMkrcqj3noAKfsNPuL6XwLdS2cFvwj1JpolKryesknuZEROnYDyqytNKu7oZht5GU/eIwPmaOuHuB1kZWWMTyjdpXHsL7h/NEcz6TpnsDN9crseU4jU+/v8KlrwDtXkzLfnpM1i4YviBkRA+XNmlvoF7FuYg2PwNmi284tWJigEEePuRpzEVX/APFfOd4iw9VAqwew84l1z3g0ImjYq6lWHUEYq50PVrjRroSxEtG20kROzj+fI1Ne9sNUXlmXw37MR0+NVkls1vK0bYJXoR0I868SGG1hCFB6iaessV3bxXUB5opRzA9/d760P6P7/wCtXVtBMciMmQA98A7fMA1jvBt0XW4smPs/91M9ux/Y0ccPXMtrqUJgflkTJUjffrSLX07kZI20jEzaZvrWrxq8dxEY+YrKxbH1fHd/TG+1V889nd2t9bWqObOO3b+tJnmlZd/Ex236DyqvtL7T78usvi20zr/UQKSjY9R1HoabvtQia3ex06JxCxHjTuMFwD9kDsK5layDt/P/AL8RyATxMc49j5tYhHRmhUf/AHGpf0iaFp+krpJsIViLRtHKF+8VxufXfrSOMh9Y4oSFdyBFH8Tv+9d+kK8Fxqdvbg5EEZY+9jn9AK6/Ts39kA8YOftOf1VQ8xz8wJWPNOhKXy+lSrKylvbhIIE5pHOw8vU+lM2fAyYKExzIyRsxCqCWJwABkmr214Xv51DSKkCn/EPtfIUUabpFto0eVw9yR7UpG/uHkKXLddaXvqy3CSoJbpA61VQwrVfo94istJvbZZ7O3PO4T6wc88edsjfHfyrEIdZJxyKB6nenv+IvAOecvINwAehoO/SG5Sh7wepijBhNj+kHjOzvLy5MVtBEiOU8cA+JIRtnrjfHlWPalrL3sn4Y1Psr+59aq9Q1WS6mdnm8QAnDYIHyPSqTUNVFtbSSn7K7AfiPYURpNEtKhRNHO9ix6xev8RiwjEcGGuXHs53Cj8R/YUCuzyu0kjMzucszHJJpyGcT3vj3itKrNl1VuUsPIHBx8qIuLLjR9R1l5dCspbayKoAjvzktygHG22/v8+9M19DBQP3lCOM5kHQNGutavorW1IWTIbmJxyb/AGq2TQ+DHt5ZLSVTGsJLXEsh3LDqSarOBuHTaRIij/nJcFyBuD5e4VpnGesW2n8N23D8VnFHdRky3c683Mc4wuc7k987bbUv1Wpc2Cuvv/j5gzNvyMwC13WVaM2dj/R05NsjYzY7nyWs51LWHuGMVsSsI25hsW/gVP4m1BsC2XZpBzPjsvYVR2VpJd3EcMQy7nA9PWmFNYRJdFxG0SpUa+dStQtI7S6+rR7+EAGc/ebqaQiVruyMzVV5io0qUik4zvjYelJjjqSiVmTCkWXHDAK6omPwPn5Vo3DkRfUQ34QT/v50H8GaTc39231eF5ZpP6UaIMlidz+VbbovAmp6MhmaW0F2wwYhJkqMdNxjO9I/EtTXXlSeTGujTkGXHDFlFP8AXZZFA8KIgZ65JxTM1ulvG7P7Kncn0qdbqbWzWyVeW7lYNKvl5D/fnVZxbPHFY/VUbMjKVZh5nr/Hxrm1y9v1nQFgqzJSon4nub64BWCBmnfI6AdB7+lC9/dvqN7PdSAh5nLY8h2HwGBV1rlx9XEljF3bMxHcjovw/Wvv7L0wcOreC+/6gZuTwPDP2eXPX9/hXW0sEAY98ATnbhuJAg+q+lH+haWukWXPIP8Am5hl8/dHZf5qh4a00XN2bmVcw25zg/ebsPh1ojvLrOd69qLNx2D94BYCx2CIubnJ61XyTE0iSXPU0yXNZhcQiunAmLjUJXGOfA8htTsdzVdGhY1Y21sWI2pqVAimSog9wQO1DWuXf1q78CI5hhJUY7t3P7URazeDSrIRxnF1OML5qO7fxQpBDyqWPYVNYzzPE4jaR4OKLuDLAT3zSyRI8UKjd87MTsR67etDlugaRcqWGegOM1uH0ZcDajrdgrW1qkMH25p3YhEOMDJ3JJ64HTNU1Vy01lmOBKYLcL1hzwLpSW8c2qSgGO2Uue4yOnzOB8KEeLzPNdRTzpIj3g+sAuuOdSSAR6bGtQu9Dm0TQWtIJI7qNiDL4J35R12PXqax7ie6NxdXtwGQrHGVQR/ZChcAD/fWkuibzbmsByJkE2nDDmZfezG7vZ5j0Zjj3dB+VFvBunjwri7YZP8A21PkOp/ahGJM4rTeDrYSaOqAe0wY/HJ/inmqbZXxCqF3NAe/BbUbonr4rfrXIo+lWGu2httUmyMCQ84+P+tFPD1voGvosd7Eba8UYLQtyhvXFQ1mxA2MiXVctiCMaelWul6TcanOsUCE5PtNjIX/AH5VqmlfRfpE5V43a5B6K1yoH7UdafwemlRARtp1jEOp8UFvyyaV3+K1LwvWMadK55xKvgHSBwxZXtzyhZVjSNAd2QEklj6kgfKjAQJpzNf6hOs1pkGFYnybsncYPUL5nt0oen1LTtEldraY3zuvLIuMKw9P5qDJxLoFuouZY7wcvSFlAGfIHP6Vz1y2XOXwefj8xGdQFfBhTeagLaC1viVinZXHNn7KDHn5ZIrK+KeJXllZYciYjAyfsg9PjUHiLjq61u6JCLBbqOWOJfurQvd3AuJEYF/sgMXOd+5Hp0pjotAa8PYOZ63U7htSMSu8jkuxLDbc+W1dgikmkSJBzO5wB61L1O0trS+khs7xby3XHLOqFA2wJ2O4wdvhVppNqLNDcSD+s49gH7o8/eaamwBciBuNv1ltGsem2cdtGc8o9pvxHuahN41wJWjjd1jHM5VSQo8z5U1LK00gVQWZjgAdzWj2mlnTeH5rOFA91NGQ5/E7DG58hn5CgbrhSAT1MtpdIXMzOJJbmVYokZ5HOFVRkmivTuB5HUPfz+Hn+6iwT8T0+VEejaFb6JBhAHuGGHlI3PoPIVYM1BX69idtXA9490/hyqM2cn2nkG3tcnpU64uYNItvGm3Y7Ig6ufL/AFqFc67aWalYMTzdsfZHvPf4UOzzz6hOZZ3LuenkB5AdhXWBC3XpOBzOyzTajdNcTHLufgB2A9KkSRhEVfPc0/Z2vTak3GHnbH2V2FbgdhMy2TE20YZSixguxAVsnI9MetettB8SXh7R9CsZ4oGFmJFVzy/WJMAlQenMd8Z8sV5c0yITajp6grvJGuFXGNx18z6+tbno2rJGI7G/gklhQkwyxfbj3zjB6jO43BFKPFazYq47czRHCmH13LHoMENlJm41uRlaQq3s2YzkJt9pz37Dp1rHeJ7ZI9R4hghx4aNMFA6DYnHw3HwrSb/UrfSYg1lazTX0inw5pxhYyRnmxuWNZvp1uZrjlmJdpuYOzdWLZyT8TQPh6ld1h/3+3YfnzLEq2AJmcKdDitH4Kn8OCEdlkKn47ig+d0jtEsDZwx3FtNJz3Az4j9BynfGBgkbdzV3wxcckz2+cGQcy/wDkP9/lTvUDfWZer0tL7jbQGY+JCpLJ7SY+8p3x/vyNAkRaNgyMVZdwQcEVvVvZf23oqZUi6iXmUY3Ze+Pcdx8azfXeF38V5rdAJerRjo3qKE0mpBHlt1EIevnI7yFp/Fd/agCTkmA7ts3zFXKccMww1oSf/V/0oNEbIxVlKsNiCMEU8i1s9NbckTat2HeFTcY3b5EUUUQx1OWNV9xevPK0rzPK+diw2x+1VsaZqXHbk9XArLykTkCEBmPUxyaZbiVpFjWMHHsKSQNvXf1r6NC5AAJJ7AVIitItuZyfdtU+No4RiNQPXvWZbHAmon1pZLBiSfBYbhPL31JkuC5NG3DnCNjLbiXVzI08g9i3RivIPNiO/wClCQ05brVprSycvAJWCSH8AOzH4fOhF1COzAdvtNxSerS24P0xru++tuuY4D7P+Z+3y6/KtPubJ7PkR88zIr/MZpfB2habYxwR3E7IBsqFMe/LZ6mjHiq305o43mmMMwXlUIvNzAen71zmt1vmXgAcRtpgKiAR1gFcKjIrRONyFKMfaBwMnyxmoz8uF5WYjGTnz74pU5VXKoSy522xn4VxYGO52z2rw4EaTw9HAWNWVraZxtTsNtuNqs4IQMV9HxPkr2xtkFtbs/fGF99V0UJlcICoJ7uwUfM1MvJfHcKv/bTp6+tMLHUgcS1YwMmWejoi6xp4hyyrMmXxjm33OO3XHwrabG28G+tucAht+uetYnYBre7t3zjDLJk9gN/0Fblp8kdpNb3UkSzBZAxQnHOOuDg5x6ilfiGRjHtLEZh/xDp8baZpl2qDleEE48wSp/assvLU2F464wUckY8s5BrZ7Z01ThiZBjNrJ4igdo3G/wAjis34jtU8FZMsZublf2dhj1z391I/D7SCaz7/AOpdB6vr+fzM04100Wuri7jH9C+USqe3N0YfPB+NRfrFpbXVvNpyToERCwnYMTIB7RGB9nPQUcXenDXtEkshg3VufFt89z+H4jb5Vn9sfBky0atgFSrrnGRjp5j8jT+h9ybT1HEKA5mucO3szBtWhRvqgKmUouBEScDYdN+1FuoaHb69bNd2QHigc0kS/wD5L5jzFYxomsfU5jG3N9Vc7r1I8j6mtD0fXZNOlQxOzQg8ysh3X1FKtVp3Vtyde309jDa2BGCOJS6rw5FM2LmHJGwlTY/P9jQ9PwlMhzbzxyD8L+y38Vudo+n8RyoZgqezzyyRbBgOxHY05Le2iTJYaZpNu0UjciIIwzOf5rBfErF9O3nv7TUVj3nn9tB1CHraSH1Ucw/KlR6VfE4FpPn/ANM1r3EWjR2EplgWNOWQwzRxNzIr4z7J8uox2IqthTIw2a3Gu3ruAmyVmAttw9qUxA+rmMechA/1ohsNLsdFZZ7y4SS4XdVxkKfRepPqavG0aO5+1c3Cg9g+1SLbhjTIPbeJpiP8Rsj5VhZqwwwT9oZXSx7Skl1O/wBeLWemwukDbSSE7sP8zdh6CiXQtDg0WIZIknO7NjvRhpHDkH1FLi8YW9vjMcKeySKXcWejPlI/Ejbswcn9aVW64NmtBgfH/sPqFaNk8mU31ojJGcVIu7ybWJ0OTlY1Qk9BgUuPSLiG6WN+WSBiJFIG0g9fLyIq8SKx0yJrhhHJIG2iU+yhO/xoN7FB45MPNi8FeTKiz0eVoyxHKn+I22aW1tbwnBYMfMmk6jrU16+A/wAF6D3VFiVm3NR6jy0uiseWnjZVWMZYgD1pua55xyJsnc9zUXJY5JJNLUV9TxPlK1gcmKVc0QcRa3DxDc2k0WlWenCC3jtylouFkKjHOfU1SItPquKqawWDHqJsD2ljcWwtn09mYJ4ltG/MRnG5Gcd+labw/eRyadFPJH46yQ8gZyVKsNubY9dunrQlxHpyRafw9cScwja1EbFRk7AMP1qz4QuPG06a2yD4DhwR5MP5BpdqALK908Ok3X6PI5b9XmldY7FFMMhPRtug+BFTdateGk8SF7Qyq2xcs2T69aHtHvlh4Y0u1E4t4p2PiTEEhcuQSQPL9quxw4beeaXXJgulWuGM0TZ+tA7qsfv/AC/OuQuAW5nZiPYDvj+TDKkAACjPzAbUtChsM6jpcrSW0bYliY5aMHvnuM7eY9aDOLNCDltWtF/pvvOg+6fxe49/X31raag2uajfSPaRW1i1u0SQRqAscQU4B8z60F2LlYwGHMjDcEbEU00t9g5PUf8AfaE7AekzGKIlgFG9XularJYHwnBaInde6+7+KsNc4Z+q813ZKWtTuyDcxfyv6VDsWt5IjFdhFZc8k2NxnGxx9oD8t6aNati56y6oRDjh/U4be4LGZRbXMZiMnZDsQT5bjB8s0ZLrOpRQeAlii37IIPrsQwzRdgANg2NuYdRWPNZXumt42MRNuHT2o3FW+n62/hiH63c2qfhSRuT8jtSrUaQOdw5hSqe001LG2MEWmPKi3BYSSLzfYwDgZ896sV4JuMBoV8VeuVHN+lAulEWqc8UhYHfIPMDRZY66kFtJkyC5ypQo+Fx3BHn/ABSu9LU/QYVUjSyHDV7ERi3wwbmzyEHPy6U3JoN0JIPFQ+FzKpyD9nPSlpxXP4CFbu58TfmBbYDtiq7UeILqWM5uJmz0OaGUXE84hYLAdIQXsdzqtxcRWzoZIE5xCWwzjvyjvio1stvolmt/qUYku5gfqlm46/53Hl6VTQXn9sSR3NpMYdRjPM0YOGDea+YP+hp6XT7q8uZLzUZuTu80vshQPyHuqnl7RtY4H+fwyqsehj17qkq6LDuQ3jco5dtiDn9BVZDdTByc5yCMYBGCMdDULV9fs7qWKCzDyWltnlYDHiN3Pu/1qC+sznaNEjHuyaIShtvTGY00/C8wltol7nHvq1ihGB5UA/2leP8A/EOPccU/Dql9EcrdS/Fsj86q+mY94UDPKgWnUQ0oLTqivpU+VTqLTwSkqtPxjevEywE1fX9JOpcH2ZjXLw2sVxHjvhBkfLNDfD+vtJPZ2T29sq8ngLNGnK5G5AbGzbnqd+m9HnBN3FrPC1qgdfrOnjwZFJ6gfZ+a4+RrL9YthpOvXkUH2bac8npg5ApLpxvL0v1BM3CkL9ZrGg6rbQwSaXfsY4WYyQzEZEZPUH0PXPY++ii30u8mjt4zeCayhJMQMoMaA9cVnsuG5JV+8A4+O9TIrCG6QSqBg9R5Gll9GTuBxn4zzNaRuGJpVzHbiwms9OK3E8w5ZpV+yq9wD69KF5dJksW5/DDx4K4cdCRjceYq54MmS0cW7ElnICLjrn9v5o1vdPgvoS0AAkxhlPf0NKDedM5Q8g94xqX3mWRq9u42OD37GqvUuFIL7M9iVhnO5iOyN7vI/lRnc6Mquy+I6xjPsYyUb3eRP871RyrLZSlJBhh8j60dXfk5Q8woVYgvZ6nqOgMbKaLmgzlracez6kHt7xtV60PC+tWSC2Eum6nk5EjAxP7umKs+e2vovBuoklTybqPce1VN/wAHtymXTpPFTqYX+2Pcehq5sRjlvSfcdD+fM3Ss9pRzW91pF20JcxyLg5jbZgehzVhba5dxgc/JIB+IYP5VVeC0TsjqVdTgqRgg+6nkWiGUMPVzNkXENNBvJ9WlkiTT3lbkY5RjhSBnPT0xj1qJPrEauUkgmVh1DYzVZpGsXejytJayuhZWUgHAORimDPLJMZXbncnJL+1n35oLyfWSRxCFBlg9xbXJz/Uj364/iptpp9jeOvjXfi4+7LMw/WnNMj03Ux4UsHgTY+1EcfHHQ0jV9Cm0eWMM6ywSjMcq9GH81mxGducGWqZWbaeDC3TdD0pAC1jHIPMSZ/U1X8UW+jxRxixRI7rn9pI2yAuO/bNCyKOmKfjQCsPJKtuLGMEr5nyJ3NOhc10LmnAuBVmMICzzCopxRXwGKcRa+gkz5QIpV7U+i0hRin0FUJmiiTLDULvTZTLZ3MtvIRgtG2CR5Hzpt3aVnkdi7uSzMxyST3pCrUuztmubiKFesjhfmaxOB6pqBNERcWVqD1EKZ/8ApFTNJn8Ofwz9iTb49qYusBuVfsjYUzG3KwI6jpSVhuU5m1XGDDWxvJdPuo7iCQrMpDBhtg5oz0rV2niZ3lLXA9oknPMPM1npk8SNJB94A1YafqJgu4pgAoUgFR0I6Hr50l1FAcZxzGeOIc6hEl5F48YAnUbj8Q/mhO/tBeIRsJOx86t5r97W5dfwnGCOnn7qq7icPMzjYNvih6VZOkJpfsekGgzwyFWBDKcEHtVnZX5Qjek6tbiRRcKPaGzeo86rY2KkUacWLmHoMHiEt5p9nr0X9UCO5Awsyjceh8xQbfabPplwYJ1ww3DDow8xV/Z3ZRutXM8EOsWZhlwGG6P3Q+dYra1Jwf0wwViwZHWASinkWly2slrM8Mq4kQ4IpSrRRb2kKsXAWjdXRirqcgjsas7nUbm+jjjncMqHIAUDfzqBGtSEXpWDkHmbrWpIYjmLjTNSFWkINsU8BvWLNClEv9H0e1u7K4lluE5+XG3913yc+6qaRBG7Krq4B2Zc4PzrqSMiuqsQHHKwHcZzik1gAQSSZdVIJJM//9k=" alt="Dear Rahi Logo" />
+    <h1>Dear Rahi</h1>
+    <p class="tagline">Be patient &amp; love myself — calm daily steps, zero guilt.</p>
+    <div class="privacy-pill">
+      <span>100% Offline &amp; Local Storage Only</span>
+    </div>
+    <button class="splash-btn" onclick="dismissSplash()">Open My Tracker</button>
+  </div>
+</div>
+
+<div class="app-shell">
+
+  <!-- ==================== SCREEN 1: TODAY ==================== -->
+  <section id="scr-today" class="screen active">
+    <div class="today-top">
+      <div class="brand-row">
+        <div class="brand-left">
+          <img class="brand-avatar" src="data:image/jpeg;base64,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" alt="Dear Rahi" onclick="showSplashAgain()" title="Dear Rahi" />
+          <div>
+            <div class="brand-title">Dear Rahi</div>
+            <div class="brand-sub">Be patient &amp; love myself</div>
+          </div>
+        </div>
+        <span class="offline-badge">Offline Vault</span>
+      </div>
+
+      <div class="day-nav">
+        <button onclick="shiftDay(-1)" aria-label="Previous day">&lsaquo;</button>
+        <div class="day-nav-mid">
+          <div id="today-date-lbl" class="day-nav-date">Day 1</div>
+          <div id="today-slot-lbl" class="day-nav-slot">Main Anchor</div>
+        </div>
+        <button onclick="shiftDay(1)" aria-label="Next day">&rsaquo;</button>
+      </div>
+
+      <div class="ring-row">
+        <div class="ring-legend">
+          <div class="ring-item"><span class="ring-dot" style="background:#3153D8"></span>Movement <strong id="leg-move">—</strong></div>
+          <div class="ring-item"><span class="ring-dot" style="background:#6C7AF0"></span>Fuel &amp; Water <strong id="leg-fuel">—</strong></div>
+          <div class="ring-item"><span class="ring-dot" style="background:#9B7CEB"></span>Mental &amp; Quiet <strong id="leg-mental">—</strong></div>
+          <div class="ring-item"><span class="ring-dot" style="background:#D89CF0"></span>Read &amp; Reset <strong id="leg-rr">—</strong></div>
+        </div>
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120" width="122" height="122">
+            <circle cx="60" cy="60" r="48" fill="none" stroke="#E8ECFA" stroke-width="11"></circle>
+            <circle id="ring-arc" cx="60" cy="60" r="48" fill="none" stroke="url(#ringGrad)" stroke-width="11"
+              stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6" transform="rotate(-90 60 60)"></circle>
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3153D8" />
+                <stop offset="55%" stop-color="#8B72EC" />
+                <stop offset="100%" stop-color="#E2A8F4" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="ring-center">
+            <div id="ring-pct" class="ring-pct">0%</div>
+            <div class="ring-lbl">Today</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wave-sep" viewBox="0 0 480 44" preserveAspectRatio="none">
+      <path d="M0,26 C110,48 210,2 330,18 C400,28 445,16 480,8 L480,44 L0,44 Z" fill="#A386EF"></path>
+    </svg>
+
+    <div class="today-wave-body">
+      <div class="wave-sec-hdr">
+        <h2>Today's Evening Anchors</h2>
+        <span id="today-cycle-pill">Cycle 1 · Day 1/28</span>
+      </div>
+
+      <!-- 1. Movement Card -->
+      <div class="glass-card">
+        <div class="gc-top">
+          <div class="gc-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M6.5 6.5h11M6.5 17.5h11M4 10v4M20 10v4M8 7v10M16 7v10"/></svg>
+          </div>
+          <div class="gc-meta">
+            <div id="mv-title" class="gc-title">Evening Movement</div>
+            <div id="mv-sub" class="gc-sub">Post-college trigger · 0.5-pt fallback counts</div>
+          </div>
+          <span id="mv-pts-badge" class="gc-badge">0.0 pt</span>
+        </div>
+        <div class="pill-row">
+          <button class="g-pill" id="mv-Full" onclick="setDayField('move','Full')">Full (1.0)</button>
+          <button class="g-pill" id="mv-Partial" onclick="setDayField('move','Partial')">Partial (0.5)</button>
+          <button class="g-pill" id="mv-Rest" onclick="setDayField('move','Rest')">Rest</button>
+          <button class="g-pill" id="mv-Missed" onclick="setDayField('move','Missed')">Missed</button>
+        </div>
+        <div class="g-inline">
+          <div class="g-field">
+            <label>Walk Minutes</label>
+            <input type="number" min="0" max="240" class="g-input" id="in-walk" placeholder="e.g., 25" oninput="setDayField('walk', this.value)" />
+          </div>
+          <div class="g-field">
+            <label>Posture Resets (#)</label>
+            <input type="number" min="0" max="15" class="g-input" id="in-posture" placeholder="e.g., 2" oninput="setDayField('posture', this.value)" />
+          </div>
+        </div>
+        <button class="expand-toggle" onclick="toggleDrawer('dr-mv')">
+          <span>Movement Blueprint &amp; Push-Up Bridge</span><span id="dr-mv-ic">+</span>
+        </button>
+        <div id="dr-mv" class="expand-box">
+          <div class="mental-panel ref-list">
+            <div class="ref-row"><strong>Sunday (Main Anchor, 25–30m):</strong> ~1.5–2h after afternoon meal. Push-up Bridge + 3 Cycle 1 moves + cooldown + 2-min check-in.</div>
+            <div class="ref-row"><strong>Mon &amp; Fri (Beginner Yoga, 10–15m):</strong> Post-college, comfy clothes → warm water → 5-pose loop (Cat-Cow, Child's Pose, Sphinx/Cobra, Wall Down Dog, Twist).</div>
+            <div class="ref-row"><strong>Tue &amp; Thu (Weekday Strength, 15–20m):</strong> 2m warm-up + Push-up Bridge + Chair Squats, Glute Bridges, Wall/Counter Plank.</div>
+            <div class="ref-row"><strong>Wednesday:</strong> Planned Rest Day (optional 60–90s laptop posture reset only).</div>
+            <div class="ref-row"><strong>Saturday (~4:30–6:30 PM, 20–30m):</strong> Brisk walk (or stairs/indoor pacing) + calf/hip stretch.</div>
+            <div class="ref-row"><strong>Push-Up Bridge:</strong> Wks 1–2 slow wall push-ups (3×12–15) → Wks 3–4 feet-back wall → Month 2+ mixed high-incline counter.</div>
+            <div class="ref-row"><strong>Heavy-Fatigue / Period Days:</strong> Full pause without guilt; log Rest &amp; prioritize early sleep.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Dairy-Free Fuel & Warm Water Card -->
+      <div class="glass-card">
+        <div class="gc-top">
+          <div class="gc-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 2.7C12 2.7 6 9.5 6 14a6 6 0 0 0 12 0c0-4.5-6-11.3-6-11.3z"/></svg>
+          </div>
+          <div class="gc-meta">
+            <div class="gc-title">Dairy-Free Fuel &amp; Warm Water</div>
+            <div class="gc-sub">No-fridge protein dinner · 5 warm mugs (~1.75–2.0 L)</div>
+          </div>
+          <span id="coffee-badge" class="gc-badge">Coffee?</span>
+        </div>
+        <div class="pill-row">
+          <button class="g-pill" id="fu-Y" onclick="setDayField('fuel','Y')">Y (All 3)</button>
+          <button class="g-pill" id="fu-Partial" onclick="setDayField('fuel','Partial')">Partial (1–2)</button>
+          <button class="g-pill" id="fu-N" onclick="setDayField('fuel','N')">N (Reset)</button>
+        </div>
+        <div class="mug-row" id="mug-row"></div>
+        <div class="mug-stat">
+          <span id="mug-liters">0 / 5 warm mugs (~0.00 L)</span>
+          <button class="mini-g-btn" id="btn-coffee" onclick="toggleCoffee()">Coffee &le; Cutoff: —</button>
+        </div>
+        <button class="expand-toggle" onclick="toggleDrawer('dr-fuel')">
+          <span>Dairy-Free Kitchen &amp; 5 Water Cues</span><span id="dr-fuel-ic">+</span>
+        </button>
+        <div id="dr-fuel" class="expand-box">
+          <div class="mental-panel ref-list">
+            <div class="ref-row"><strong>Lactose-Free Filter:</strong> No milk, curd, buttermilk, paneer, ghee, butter, whey, or kadhi.</div>
+            <div class="ref-row"><strong>Canteen Breakfast (8–9 AM):</strong> Poha, upma, idli-sambar, besan chilla, or boiled eggs.</div>
+            <div class="ref-row"><strong>Mess Lunch (12–3 PM):</strong> Dry veg sabzi, plain dal, roti/rice, raw salad.</div>
+            <div class="ref-row"><strong>Home Single-Pot Dinner (7–8 PM):</strong> Single-day wet portions — green moong dal, khichdi, egg bhurji/boiled, chana masala, soya curry, drumstick without curd, sukat.</div>
+            <div class="ref-row"><strong>5 Warm Mugs (~350–400 mL each):</strong> 1) Wake-up · 2) Mid-morning flask · 3) Post-lunch · 4) Pre-commute · 5) Post-workout before dinner.</div>
+            <div class="ref-row"><strong>Coffee Step-Down:</strong> Morning black coffee freely; slide 2nd cup toward ~2:30–3:30 PM or warm ginger/cinnamon/herbal swap.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Post-Dinner Closing Reset Card -->
+      <div class="glass-card">
+        <div class="gc-top">
+          <div class="gc-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <div class="gc-meta">
+            <div class="gc-title">Post-Dinner Closing Reset</div>
+            <div class="gc-sub">~8:00 PM · 10m dishes/cooker + 5m zone sweep · No phone rule</div>
+          </div>
+          <span id="zone-badge" class="gc-badge">Zone</span>
+        </div>
+        <div class="pill-row">
+          <button class="g-pill" id="rs-Y" onclick="setDayField('reset','Y')">Y (10–15m)</button>
+          <button class="g-pill" id="rs-Partial" onclick="setDayField('reset','Partial')">Partial (2m Rinse)</button>
+          <button class="g-pill" id="rs-N" onclick="setDayField('reset','N')">N</button>
+        </div>
+        <div class="timer-strip">
+          <div>
+            <div style="font-size:10px;opacity:0.8;font-weight:700;text-transform:uppercase;">15-Min Closing Timer</div>
+            <div id="reset-timer" class="timer-val">15:00</div>
+          </div>
+          <div class="timer-btns">
+            <button class="mini-g-btn solid" id="timer-toggle-btn" onclick="toggleResetTimer()">Start</button>
+            <button class="mini-g-btn" onclick="resetClosingTimer()">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Reading Card -->
+      <div class="glass-card">
+        <div class="gc-top">
+          <div class="gc-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div class="gc-meta">
+            <div class="gc-title">Physical Reading (5–10 Pages)</div>
+            <div id="today-book-hint" class="gc-sub">Cozy comfort read pre-bed · Second book Sun after lunch</div>
+          </div>
+          <button class="mini-g-btn" onclick="switchTab('labs','books')">Books</button>
+        </div>
+        <div class="pill-row">
+          <button class="g-pill" id="rd-Y" onclick="setDayField('read','Y')">Y (5–10+ pg)</button>
+          <button class="g-pill" id="rd-Partial" onclick="setDayField('read','Partial')">Partial (2–4 pg)</button>
+          <button class="g-pill" id="rd-N" onclick="setDayField('read','N')">N</button>
+        </div>
+      </div>
+
+      <!-- 5. Mental Grounding + Paper Dump + History -->
+      <div class="glass-card">
+        <div class="gc-top">
+          <div class="gc-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>
+          </div>
+          <div class="gc-meta">
+            <div class="gc-title">Mental Grounding &amp; Paper Dump</div>
+            <div class="gc-sub">60-sec evening line · Quiet pocket (3→5m) · Spiral reset</div>
+          </div>
+          <span id="mental-cnt-badge" class="gc-badge">0 logs</span>
+        </div>
+        <div class="pill-row">
+          <button class="g-pill" id="mh-Y" onclick="setDayField('mental','Y')">Y (Done)</button>
+          <button class="g-pill" id="mh-Partial" onclick="setDayField('mental','Partial')">Partial (3 words)</button>
+          <button class="g-pill" id="mh-N" onclick="setDayField('mental','N')">N</button>
+        </div>
+
+        <button class="expand-toggle" onclick="toggleDrawer('dr-mental')">
+          <span>Write 60-Sec Line / Paper Dump &amp; View History</span><span id="dr-mental-ic">+</span>
+        </button>
+
+        <div id="dr-mental" class="expand-box">
+          <div class="mental-panel">
+            <div class="seg-bar" style="margin-bottom:10px;">
+              <button class="seg-btn active" id="mtab-line" onclick="switchMentalMode('line')">60-Sec Line</button>
+              <button class="seg-btn" id="mtab-dump" onclick="switchMentalMode('dump')">Paper Dump</button>
+              <button class="seg-btn" id="mtab-hist" onclick="switchMentalMode('hist')">History</button>
+            </div>
+
+            <!-- Mode: 60-Sec Line -->
+            <div id="mview-line">
+              <div class="f-row">
+                <label class="f-lbl">1 Thing I Handled Today (3 words okay on tired days)</label>
+                <input id="ml-handled" class="f-in" placeholder="e.g., Finished dinner & rinsed cooker" />
+              </div>
+              <div class="f-row">
+                <label class="f-lbl">1 Steady / Calm Note</label>
+                <input id="ml-steady" class="f-in" placeholder="e.g., Took 3 quiet screen-free minutes" />
+              </div>
+              <button class="btn-primary" style="width:100%" onclick="saveEveningLine()">Save Evening Line</button>
+            </div>
+
+            <!-- Mode: Paper Dump -->
+            <div id="mview-dump" style="display:none;">
+              <div class="f-row">
+                <label class="f-lbl">Headline / Spiral Name (Optional)</label>
+                <input id="md-title" class="f-in" placeholder="e.g., Overthinking next week's deadlines" />
+              </div>
+              <div class="f-row">
+                <label class="f-lbl">In My Control / Next 10-Min Step</label>
+                <textarea id="md-control" class="f-ta" placeholder="What tiny step can I take (or schedule)?"></textarea>
+              </div>
+              <div class="f-row">
+                <label class="f-lbl">Not Mine / Wait (Parked on Paper)</label>
+                <textarea id="md-parked" class="f-ta" placeholder="What I am releasing off my mind right now..."></textarea>
+              </div>
+              <div class="f-row" style="display:flex;align-items:center;gap:8px;">
+                <input type="checkbox" id="md-late" style="width:17px;height:17px;" />
+                <label for="md-late" style="font-size:12px;font-weight:700;color:var(--cobalt-deep);cursor:pointer;">
+                  Late-Night Park (After 9:15 PM — handle after 10 AM tomorrow)
+                </label>
+              </div>
+              <button class="btn-primary" style="width:100%" onclick="savePaperDump()">Save Paper Dump</button>
+            </div>
+
+            <!-- Mode: History -->
+            <div id="mview-hist" style="display:none;">
+              <div class="chip-row">
+                <button class="chip active" id="mf-all" onclick="setMentalFilter('all')">All</button>
+                <button class="chip" id="mf-line" onclick="setMentalFilter('line')">Evening Lines</button>
+                <button class="chip" id="mf-dump" onclick="setMentalFilter('dump')">Paper Dumps</button>
+              </div>
+              <div id="mental-hist-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Energy & Neutral Day Note -->
+      <div class="glass-card">
+        <div class="gc-top" style="margin-bottom:8px;">
+          <div class="gc-meta">
+            <div class="gc-title">Energy &amp; Neutral Note</div>
+            <div class="gc-sub">Sleep window ~10–11 PM · Wind-down ~9:15 PM</div>
+          </div>
+        </div>
+        <div class="pill-row" style="margin-bottom:9px;">
+          <button class="g-pill" id="en-1" onclick="setDayField('energy',1)">1</button>
+          <button class="g-pill" id="en-2" onclick="setDayField('energy',2)">2</button>
+          <button class="g-pill" id="en-3" onclick="setDayField('energy',3)">3</button>
+          <button class="g-pill" id="en-4" onclick="setDayField('energy',4)">4</button>
+          <button class="g-pill" id="en-5" onclick="setDayField('energy',5)">5</button>
+        </div>
+        <input type="text" class="g-input" id="in-note" placeholder="Optional neutral note for today..." oninput="setDayField('note', this.value)" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 2: PROGRESS ==================== -->
+  <section id="scr-progress" class="screen">
+    <div class="clean-hdr">
+      <div class="clean-hdr-top">
+        <div>
+          <h1>Progress &amp; History</h1>
+          <p id="prog-cycle-sub">Cycle 1 (28-Day Rhythm) · Live Roll-Ups</p>
+        </div>
+        <button class="mini-g-btn solid" onclick="openBackupModal()">Backup</button>
+      </div>
+      <svg class="clean-wave" viewBox="0 0 480 26" preserveAspectRatio="none">
+        <path d="M0,14 C130,30 320,0 480,16 L480,26 L0,26 Z" fill="#F5F7FF"></path>
+      </svg>
+    </div>
+
+    <div class="clean-body">
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-lbl">Movement Points</div>
+          <div id="kp-move" class="kpi-val">0.0 / 24</div>
+          <div class="kpi-note">Min target: 18.0 pts (75%)</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-lbl">Walk Minutes</div>
+          <div id="kp-walk" class="kpi-val">0 m</div>
+          <div class="kpi-note">4-wk target: 180 min</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-lbl">Fuel &amp; Water</div>
+          <div id="kp-fuel" class="kpi-val">0 / 28</div>
+          <div id="kp-mugs" class="kpi-note">Avg warm mugs: —</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-lbl">Daily Anchors</div>
+          <div id="kp-anchors" class="kpi-val">0 / 0 / 0</div>
+          <div class="kpi-note">Mental · Read · Reset (Y+P)</div>
+        </div>
+      </div>
+
+      <!-- Weekly Movement Chart -->
+      <div class="card">
+        <div class="card-hdr">
+          <div>
+            <h3 class="card-title">Weekly Movement Points</h3>
+            <p class="card-sub">Actual vs. 6.0 pts/week target</p>
+          </div>
+          <span class="badge b-info">4 Weeks</span>
+        </div>
+        <div id="chart-weekly-move"></div>
+      </div>
+
+      <!-- Pillars Consistency Bars -->
+      <div class="card">
+        <div class="card-hdr">
+          <div>
+            <h3 class="card-title">Cycle Consistency (Target 18+/28)</h3>
+            <p class="card-sub">Y and Partial both count — anti-guilt pacing</p>
+          </div>
+        </div>
+        <div id="pillar-bars"></div>
+      </div>
+
+      <!-- 28-Day Cycle Calendar -->
+      <div class="card">
+        <div class="card-hdr">
+          <div>
+            <h3 class="card-title">28-Day Cycle Map</h3>
+            <p class="card-sub">Tap any day to jump and edit</p>
+          </div>
+          <input type="date" id="cycle-start-in" class="f-in" style="width:auto;padding:5px 8px;font-size:11.5px;" onchange="changeCycleStart(this.value)" />
+        </div>
+        <div id="cal-grid" class="cal-grid"></div>
+      </div>
+
+      <!-- Clean Code-Free Goals Map -->
+      <div class="card">
+        <div class="card-hdr">
+          <div>
+            <h3 class="card-title">My Complete Goals Map</h3>
+            <p class="card-sub">27 personal items · Zero spreadsheet codes</p>
+          </div>
+        </div>
+        <div class="chip-row" id="map-filter-row"></div>
+        <div id="goals-map-list"></div>
+      </div>
+
+      <!-- Offline Safety & Reset -->
+      <div class="card">
+        <div class="card-hdr">
+          <div>
+            <h3 class="card-title">Offline Data &amp; Privacy</h3>
+            <p class="card-sub">Stored strictly on this device. Export monthly for safekeeping.</p>
+          </div>
+        </div>
+        <div class="pill-row">
+          <button class="btn-soft" style="flex:1" onclick="openBackupModal()">Backup / Restore</button>
+          <button class="btn-soft" style="flex:1" onclick="exportDailyCSV()">Export CSV</button>
+          <button class="btn-danger" onclick="openResetModal()">Reset</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 3: LABS & PLAY ==================== -->
+  <section id="scr-labs" class="screen">
+    <div class="clean-hdr">
+      <div class="clean-hdr-top">
+        <div>
+          <h1>Labs &amp; Play</h1>
+          <p>Quantum Research · Papers · AI Tools · Books · Hobbies</p>
+        </div>
+      </div>
+      <svg class="clean-wave" viewBox="0 0 480 26" preserveAspectRatio="none">
+        <path d="M0,14 C130,30 320,0 480,16 L480,26 L0,26 Z" fill="#F5F7FF"></path>
+      </svg>
+    </div>
+
+    <div class="clean-body">
+      <div class="seg-bar">
+        <button class="seg-btn active" id="ltab-qc" onclick="switchLabsSub('qc')">Quantum</button>
+        <button class="seg-btn" id="ltab-ai" onclick="switchLabsSub('ai')">AI Tools</button>
+        <button class="seg-btn" id="ltab-books" onclick="switchLabsSub('books')">Books</button>
+        <button class="seg-btn" id="ltab-hobbies" onclick="switchLabsSub('hobbies')">Hobbies</button>
+      </div>
+
+      <!-- SUB 1: QUANTUM & PAPERS -->
+      <div id="lview-qc">
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Quantum Computing Study Log</h3>
+              <p class="card-sub">8:15–8:45/9:00 PM weekdays · Sun 60m synthesis</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-qc')">+ Log Study</button>
+          </div>
+          <div id="qc-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Research Paper Summaries</h3>
+              <p class="card-sub">On-demand log — add whenever convenient</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-paper')">+ Add Paper</button>
+          </div>
+          <div id="paper-list"></div>
+        </div>
+      </div>
+
+      <!-- SUB 2: AI TOOLS & YOUTUBE -->
+      <div id="lview-ai" style="display:none;">
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Monthly Channel Rhythm</h3>
+              <p class="card-sub">1 explainer/wk (Sat) · 1 song/poem video/mo</p>
+            </div>
+            <span id="yt-count-badge" class="badge b-info">0 / 5</span>
+          </div>
+          <div id="yt-checks" class="pill-row"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">AI Tools Learning Log</h3>
+              <p class="card-sub">Track what excited you &amp; whether you'll use it again</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-ai')">+ Log Tool</button>
+          </div>
+          <div class="chip-row">
+            <button class="chip active" id="aif-All" onclick="setAiFilter('All')">All</button>
+            <button class="chip" id="aif-Keep" onclick="setAiFilter('Keep')">Keep</button>
+            <button class="chip" id="aif-Park" onclick="setAiFilter('Park')">Park</button>
+            <button class="chip" id="aif-Drop" onclick="setAiFilter('Drop')">Drop</button>
+          </div>
+          <div id="ai-list"></div>
+        </div>
+      </div>
+
+      <!-- SUB 3: BOOKS + COMPLETED HISTORY -->
+      <div id="lview-books" style="display:none;">
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Currently Reading (2-Book Pairing)</h3>
+              <p class="card-sub">Cozy comfort read pre-bed · Second book Sun after lunch</p>
+            </div>
+          </div>
+          <div id="active-books-wrap"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Completed Books History</h3>
+              <p id="books-done-sub" class="card-sub">0 books completed</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-book-done')">+ Add Finished</button>
+          </div>
+          <div id="books-hist-list"></div>
+        </div>
+      </div>
+
+      <!-- SUB 4: HOBBIES (EMPTY + HISTORY + SPARK PARKING) -->
+      <div id="lview-hobbies" style="display:none;">
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Active Hobby Trials</h3>
+              <p class="card-sub">Low-effort, portable 2-week trials · Add at your own pace</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-hobby')">+ Add Trial</button>
+          </div>
+          <div id="hobby-active-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Hobby History</h3>
+              <p class="card-sub">Completed, rotated, or retired trials</p>
+            </div>
+          </div>
+          <div id="hobby-hist-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Spark Parking</h3>
+              <p class="card-sub">Drop shiny ideas here so they don't derail current trials</p>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;margin-bottom:9px;">
+            <input id="spark-in" class="f-in" placeholder="e.g., Origami bookmark, water-jar plant..." />
+            <button class="btn-primary" onclick="addSpark()">Park</button>
+          </div>
+          <div id="spark-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 4: MONEY & TRAVEL ==================== -->
+  <section id="scr-money" class="screen">
+    <div class="clean-hdr">
+      <div class="clean-hdr-top">
+        <div>
+          <h1>Money &amp; Travel</h1>
+          <p>Monthly Budget · Daily Spend · Travel History</p>
+        </div>
+        <input type="month" id="money-month-in" class="f-in" style="width:auto;padding:5px 8px;font-size:12px;background:rgba(255,255,255,0.2);color:#fff;border-color:rgba(255,255,255,0.4);" onchange="changeMoneyMonth(this.value)" />
+      </div>
+      <svg class="clean-wave" viewBox="0 0 480 26" preserveAspectRatio="none">
+        <path d="M0,14 C130,30 320,0 480,16 L480,26 L0,26 Z" fill="#F5F7FF"></path>
+      </svg>
+    </div>
+
+    <div class="clean-body">
+      <div class="seg-bar">
+        <button class="seg-btn active" id="btab-budget" onclick="switchMoneySub('budget')">Budget</button>
+        <button class="seg-btn" id="btab-spend" onclick="switchMoneySub('spend')">Daily Spend</button>
+        <button class="seg-btn" id="btab-travel" onclick="switchMoneySub('travel')">Travel</button>
+      </div>
+
+      <!-- SUB 1: MONTHLY BUDGET -->
+      <div id="bview-budget">
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Payday Core (Save &amp; Invest First)</h3>
+              <p class="card-sub">₹10,000 saving goal + separate investment on top</p>
+            </div>
+            <span id="sav-rate-badge" class="badge b-ok">Rate: —</span>
+          </div>
+          <div class="f-grid">
+            <div class="f-row">
+              <label class="f-lbl">Take-Home Income (₹)</label>
+              <input type="number" id="bg-income" class="f-in" placeholder="0" oninput="setBudgetCore('income', this.value)" />
+            </div>
+            <div class="f-row">
+              <label class="f-lbl">Monthly Saving (₹)</label>
+              <input type="number" id="bg-saving" class="f-in" placeholder="10000" oninput="setBudgetCore('saving', this.value)" />
+            </div>
+            <div class="f-row">
+              <label class="f-lbl">Separate Investment (₹)</label>
+              <input type="number" id="bg-invest" class="f-in" placeholder="0" oninput="setBudgetCore('invest', this.value)" />
+            </div>
+            <div class="f-row">
+              <label class="f-lbl">Travel Sinking Fund (₹)</label>
+              <input type="number" id="bg-travel" class="f-in" placeholder="4700" oninput="setBudgetCore('travelFund', this.value)" />
+            </div>
+          </div>
+          <div id="bud-summary-strip" style="background:#F3F6FF;border-radius:12px;padding:10px 12px;font-size:12px;color:var(--ink-soft);margin-top:4px;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">9 Spending Categories</h3>
+              <p class="card-sub">Actuals auto-sum from Daily Spend entries</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-spend')">+ Log Spend</button>
+          </div>
+          <div id="bud-cats-wrap"></div>
+        </div>
+
+        <div class="card" style="background:#F6F4FF;border-color:#DFD6FA;">
+          <div style="font-size:12.5px;font-weight:700;color:#4C3596;">Phone Calendar Only (Kept Off-App)</div>
+          <div style="font-size:11.5px;color:#6250A1;margin-top:3px;">Social Networking and Family Relations stay gently on your phone calendar—never inside a tracker table.</div>
+        </div>
+      </div>
+
+      <!-- SUB 2: DAILY EXPENSE LOG & HISTORY -->
+      <div id="bview-spend" style="display:none;">
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Daily Spend Log</h3>
+              <p id="spend-month-tot" class="card-sub">Month total: ₹0</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-spend')">+ Log Spend</button>
+          </div>
+          <div class="chip-row" id="spend-cat-chips"></div>
+          <div id="spend-hist-list"></div>
+        </div>
+      </div>
+
+      <!-- SUB 3: TRAVEL FUND & HISTORY -->
+      <div id="bview-travel" style="display:none;">
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Travel Sinking Fund</h3>
+              <p class="card-sub">Short trip q2–3 mo (~₹5k) · Long trip q6 mo (~₹18k)</p>
+            </div>
+            <span class="badge b-info">₹56k–₹66k/yr</span>
+          </div>
+          <div class="f-grid">
+            <div class="f-row">
+              <label class="f-lbl">Saved in Travel Bucket (₹)</label>
+              <input type="number" id="tr-saved" class="f-in" placeholder="0" oninput="setTravelSaved(this.value)" />
+            </div>
+            <div class="f-row">
+              <label class="f-lbl">Annual Target (₹)</label>
+              <input type="number" id="tr-target" class="f-in" placeholder="56000" oninput="setTravelTarget(this.value)" />
+            </div>
+          </div>
+          <div class="bar-track mt-8"><div id="tr-bar" class="bar-fill" style="width:0%"></div></div>
+          <div id="tr-bar-lbl" style="font-size:11.5px;color:var(--ink-soft);margin-top:6px;display:flex;justify-content:space-between;"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-hdr">
+            <div>
+              <h3 class="card-title">Travel History</h3>
+              <p id="tr-stats-sub" class="card-sub">0 trips logged · ₹0 total spent</p>
+            </div>
+            <button class="btn-primary btn-xs" onclick="openModal('m-trip')">+ Log Trip</button>
+          </div>
+          <div id="trip-hist-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ==================== BOTTOM NAVIGATION ==================== -->
+<div class="bottom-nav-wrap">
+  <nav class="bottom-nav">
+    <button class="nav-btn active" id="nav-today" onclick="switchTab('today')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <span>Today</span>
+    </button>
+    <button class="nav-btn" id="nav-progress" onclick="switchTab('progress')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M7 15v-4M12 15V7M17 15v-6"/></svg>
+      <span>Progress</span>
+    </button>
+    <div class="fab-slot">
+      <button class="fab-btn" onclick="openModal('m-quick')" aria-label="Quick Log">+</button>
+    </div>
+    <button class="nav-btn" id="nav-labs" onclick="switchTab('labs')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3h6M10 3v6l-4.5 7.5A2 2 0 0 0 7.2 19.5h9.6a2 2 0 0 0 1.7-3L14 9V3"/></svg>
+      <span>Labs &amp; Play</span>
+    </button>
+    <button class="nav-btn" id="nav-money" onclick="switchTab('money')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M15 14h2"/></svg>
+      <span>Money</span>
+    </button>
+  </nav>
+</div>
+
+<!-- ==================== MODALS ==================== -->
+
+<!-- Quick Log Sheet -->
+<div id="m-quick" class="modal-bg" onclick="bgClose(event,'m-quick')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Quick Log</h3>
+    <p class="sheet-sub">Jump straight to any log — saved offline on this device.</p>
+    <div class="quick-grid">
+      <button class="quick-tile" onclick="closeModal('m-quick');openModal('m-spend')"><strong>Log Spend (₹)</strong><span>Auto-updates budget</span></button>
+      <button class="quick-tile" onclick="closeModal('m-quick');jumpToPaperDump()"><strong>Paper Dump</strong><span>Spiral reset + history</span></button>
+      <button class="quick-tile" onclick="closeModal('m-quick');openModal('m-qc')"><strong>Quantum Study</strong><span>Learned &amp; excited me</span></button>
+      <button class="quick-tile" onclick="closeModal('m-quick');openModal('m-paper')"><strong>Paper Summary</strong><span>On-demand research note</span></button>
+      <button class="quick-tile" onclick="closeModal('m-quick');openModal('m-ai')"><strong>AI Tool Log</strong><span>Keep / Park / Drop</span></button>
+      <button class="quick-tile" onclick="closeModal('m-quick');openModal('m-hobby')"><strong>Hobby Trial</strong><span>2-week free experiment</span></button>
+      <button class="quick-tile" onclick="closeModal('m-quick');openModal('m-trip')"><strong>Log Trip</strong><span>Place, cost &amp; memory</span></button>
+      <button class="quick-tile" onclick="closeModal('m-quick');openModal('m-book-done')"><strong>Finished Book</strong><span>Add to book history</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- Log Expense Modal -->
+<div id="m-spend" class="modal-bg" onclick="bgClose(event,'m-spend')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Log Daily Spend</h3>
+    <p class="sheet-sub">Automatically totals into your Monthly Budget actuals.</p>
+    <div class="f-grid">
+      <div class="f-row"><label class="f-lbl">Date</label><input type="date" id="sp-date" class="f-in" /></div>
+      <div class="f-row"><label class="f-lbl">Amount (₹)</label><input type="number" id="sp-amt" class="f-in" placeholder="e.g., 120" /></div>
+    </div>
+    <div class="f-row"><label class="f-lbl">Category</label><select id="sp-cat" class="f-sel"></select></div>
+    <div class="f-row"><label class="f-lbl">Short Note</label><input id="sp-note" class="f-in" placeholder="e.g., Mess lunch, veg market, auto" /></div>
+    <button class="btn-primary" style="width:100%" onclick="saveExpense()">Save Expense</button>
+  </div>
+</div>
+
+<!-- Quantum Study Modal -->
+<div id="m-qc" class="modal-bg" onclick="bgClose(event,'m-qc')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Log Quantum Study</h3>
+    <p class="sheet-sub">Capture what you learned, what sparked excitement, and one next idea.</p>
+    <div class="f-grid">
+      <div class="f-row"><label class="f-lbl">Date</label><input type="date" id="qc-date" class="f-in" /></div>
+      <div class="f-row"><label class="f-lbl">Minutes</label><input type="number" id="qc-min" class="f-in" placeholder="30" /></div>
+    </div>
+    <div class="f-row"><label class="f-lbl">Source / Topic</label><input id="qc-topic" class="f-in" placeholder="e.g., Tensor products, Barren plateaus" /></div>
+    <div class="f-row"><label class="f-lbl">What I Learned Today</label><textarea id="qc-learn" class="f-ta" placeholder="1–2 lines in your own words"></textarea></div>
+    <div class="f-row"><label class="f-lbl">What Excited Me</label><input id="qc-excite" class="f-in" placeholder="Spark / visual insight" /></div>
+    <div class="f-row"><label class="f-lbl">My Thought / Next Test</label><input id="qc-next" class="f-in" placeholder="Small Python check or question" /></div>
+    <div class="f-row">
+      <label class="f-lbl">Status</label>
+      <select id="qc-status" class="f-sel"><option value="Y">Y (Full 30–45m)</option><option value="Partial">Partial (10–15m)</option><option value="N">N</option></select>
+    </div>
+    <button class="btn-primary" style="width:100%" onclick="saveQcLog()">Save Study Entry</button>
+  </div>
+</div>
+
+<!-- Research Paper Modal -->
+<div id="m-paper" class="modal-bg" onclick="bgClose(event,'m-paper')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Add Paper Summary</h3>
+    <p class="sheet-sub">On-demand log — save only what matters.</p>
+    <div class="f-grid">
+      <div class="f-row"><label class="f-lbl">Date</label><input type="date" id="pp-date" class="f-in" /></div>
+      <div class="f-row"><label class="f-lbl">Paper Title / Ref</label><input id="pp-title" class="f-in" placeholder="e.g., McClean et al. (2018)" /></div>
+    </div>
+    <div class="f-row"><label class="f-lbl">Core Claim</label><textarea id="pp-claim" class="f-ta" placeholder="Main result in plain words"></textarea></div>
+    <div class="f-row"><label class="f-lbl">Math / Method</label><textarea id="pp-method" class="f-ta" placeholder="Key ansatz, proof idea, or simulation setup"></textarea></div>
+    <div class="f-row"><label class="f-lbl">Gap or Idea to Test</label><input id="pp-gap" class="f-in" placeholder="What could I test in Python?" /></div>
+    <button class="btn-primary" style="width:100%" onclick="savePaper()">Save Paper Summary</button>
+  </div>
+</div>
+
+<!-- AI Tool Modal -->
+<div id="m-ai" class="modal-bg" onclick="bgClose(event,'m-ai')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Log AI Tool</h3>
+    <p class="sheet-sub">Keep your stack lean — decide Keep, Park, or Drop.</p>
+    <div class="f-grid">
+      <div class="f-row"><label class="f-lbl">Date</label><input type="date" id="ai-date" class="f-in" /></div>
+      <div class="f-row"><label class="f-lbl">AI Tool Name</label><input id="ai-tool" class="f-in" placeholder="e.g., Google AI Studio TTS, Suno" /></div>
+    </div>
+    <div class="f-row"><label class="f-lbl">What It Helped Make</label><input id="ai-out" class="f-in" placeholder="e.g., Weekly explainer VO, lyric video" /></div>
+    <div class="f-row"><label class="f-lbl">What I Learned</label><textarea id="ai-learn" class="f-ta" placeholder="Prompt trick, setting, or limitation"></textarea></div>
+    <div class="f-row"><label class="f-lbl">What Excited Me</label><input id="ai-excite" class="f-in" placeholder="Time saved or creative spark" /></div>
+    <div class="f-grid">
+      <div class="f-row">
+        <label class="f-lbl">Will I Use It Again?</label>
+        <select id="ai-verdict" class="f-sel"><option value="Keep">Keep</option><option value="Park">Park</option><option value="Drop">Drop</option></select>
+      </div>
+      <div class="f-row"><label class="f-lbl">Next Experiment</label><input id="ai-next" class="f-in" placeholder="Optional next test" /></div>
+    </div>
+    <button class="btn-primary" style="width:100%" onclick="saveAiLog()">Save AI Tool Entry</button>
+  </div>
+</div>
+
+<!-- Completed Book Modal -->
+<div id="m-book-done" class="modal-bg" onclick="bgClose(event,'m-book-done')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Add Finished Book</h3>
+    <p class="sheet-sub">Record a completed or paused/DNF book into your reading history.</p>
+    <div class="f-row"><label class="f-lbl">Book Title</label><input id="bd-title" class="f-in" placeholder="Title &amp; author" /></div>
+    <div class="f-grid">
+      <div class="f-row"><label class="f-lbl">Finished Date</label><input type="date" id="bd-date" class="f-in" /></div>
+      <div class="f-row"><label class="f-lbl">Pages</label><input type="number" id="bd-pages" class="f-in" placeholder="e.g., 240" /></div>
+    </div>
+    <div class="f-row">
+      <label class="f-lbl">Outcome</label>
+      <select id="bd-status" class="f-sel"><option value="Completed">Completed</option><option value="Paused / DNF">Paused / DNF (Guilt-Free)</option></select>
+    </div>
+    <div class="f-row"><label class="f-lbl">1-Line Takeaway</label><input id="bd-note" class="f-in" placeholder="What stayed with me?" /></div>
+    <button class="btn-primary" style="width:100%" onclick="saveFinishedBook()">Save to Book History</button>
+  </div>
+</div>
+
+<!-- Hobby Trial Modal -->
+<div id="m-hobby" class="modal-bg" onclick="bgClose(event,'m-hobby')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Add Hobby Trial</h3>
+    <p class="sheet-sub">Zero pressure — switching after a trial counts as completing it.</p>
+    <div class="f-row"><label class="f-lbl">Hobby Name</label><input id="hb-name" class="f-in" placeholder="e.g., Craft origami, Logic puzzles, Plant care" /></div>
+    <div class="f-grid">
+      <div class="f-row"><label class="f-lbl">Start Date</label><input type="date" id="hb-date" class="f-in" /></div>
+      <div class="f-row"><label class="f-lbl">Window</label><input id="hb-win" class="f-in" value="2 weeks" /></div>
+    </div>
+    <div class="f-grid">
+      <div class="f-row"><label class="f-lbl">Cost (₹)</label><input type="number" id="hb-cost" class="f-in" value="0" /></div>
+      <div class="f-row">
+        <label class="f-lbl">Enjoyment (1–5)</label>
+        <select id="hb-fun" class="f-sel"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+    </div>
+    <div class="f-row"><label class="f-lbl">What I Made / Tried</label><input id="hb-tried" class="f-in" placeholder="Small things tried so far" /></div>
+    <div class="f-row">
+      <label class="f-lbl">Status / Verdict</label>
+      <select id="hb-status" class="f-sel">
+        <option value="Active">Active Trial</option>
+        <option value="Keep">Finished — Keep</option>
+        <option value="Rotate Back">Finished — Rotate Back</option>
+        <option value="Retire">Finished — Retire</option>
+      </select>
+    </div>
+    <button class="btn-primary" style="width:100%" onclick="saveHobby()">Save Hobby Trial</button>
+  </div>
+</div>
+
+<!-- Trip Modal -->
+<div id="m-trip" class="modal-bg" onclick="bgClose(event,'m-trip')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Log a Trip</h3>
+    <p class="sheet-sub">Keep a clean record of places visited and trip costs.</p>
+    <div class="f-row"><label class="f-lbl">Place / Destination</label><input id="tp-place" class="f-in" placeholder="e.g., Lonavala, Konkan, Mahabaleshwar" /></div>
+    <div class="f-grid">
+      <div class="f-row">
+        <label class="f-lbl">Trip Type</label>
+        <select id="tp-type" class="f-sel"><option value="Short">Short (q2–3 mo)</option><option value="Long">Long (q6 mo)</option></select>
+      </div>
+      <div class="f-row"><label class="f-lbl">Total Cost (₹)</label><input type="number" id="tp-cost" class="f-in" placeholder="e.g., 4500" /></div>
+    </div>
+    <div class="f-row"><label class="f-lbl">Dates</label><input id="tp-dates" class="f-in" placeholder="e.g., 14–16 Feb 2027" /></div>
+    <div class="f-row"><label class="f-lbl">1-Line Memory / Highlight</label><textarea id="tp-note" class="f-ta" placeholder="Best moment from the trip"></textarea></div>
+    <button class="btn-primary" style="width:100%" onclick="saveTrip()">Save to Travel History</button>
+  </div>
+</div>
+
+<!-- Offline Backup / Restore Modal -->
+<div id="m-backup" class="modal-bg" onclick="bgClose(event,'m-backup')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Offline Backup &amp; Restore</h3>
+    <p class="sheet-sub">Because Dear Rahi works 100% offline, export or copy your backup JSON once a month.</p>
+    <div class="pill-row" style="margin-bottom:10px;">
+      <button class="btn-primary" style="flex:1" onclick="downloadBackupJSON()">Download JSON</button>
+      <button class="btn-soft" style="flex:1" onclick="copyBackupJSON()">Copy Backup Text</button>
+    </div>
+    <div class="f-row">
+      <label class="f-lbl">Restore From Backup File (.json)</label>
+      <input type="file" accept=".json,application/json" class="f-in" onchange="importBackupFile(event)" />
+    </div>
+    <div class="f-row">
+      <label class="f-lbl">Or Paste Backup Text to Restore</label>
+      <textarea id="bk-paste" class="f-ta" placeholder="Paste saved Dear Rahi JSON backup here..."></textarea>
+    </div>
+    <button class="btn-soft" style="width:100%" onclick="restoreFromPaste()">Restore Pasted Backup</button>
+  </div>
+</div>
+
+<!-- Reset Confirmation Modal -->
+<div id="m-reset" class="modal-bg" onclick="bgClose(event,'m-reset')">
+  <div class="sheet">
+    <div class="sheet-handle"></div>
+    <h3 class="sheet-title">Reset All Local Data?</h3>
+    <p class="sheet-sub">This clears all logged entries on this device and returns Dear Rahi to a clean empty state. Make sure you backed up first.</p>
+    <div class="pill-row">
+      <button class="btn-soft" style="flex:1" onclick="closeModal('m-reset')">Cancel</button>
+      <button class="btn-danger" style="flex:1" onclick="confirmResetAll()">Yes, Clear Everything</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+(function() {
+  'use strict';
+
+  const STORAGE_KEY = 'dear_rahi_offline_v1';
+
+  const BUDGET_CATEGORIES = [
+    'Rent',
+    'Utilities & Local Commute',
+    'Food (Canteen / Mess / Outside)',
+    'Grocery (Home Kitchen)',
+    'Personal Care & Household',
+    'Shopping',
+    'Hobbies',
+    'Medical',
+    'Gifts & Misc'
+  ];
+
+  const WEEKDAY_SLOTS = [
+    { name: 'Main Anchor (Strength + Check-in)', sub: '~1.5–2h after afternoon meal · 25–30m (+ opt walk)', zone: 'Kitchen & dry prep', rest: false },
+    { name: 'Beginner Yoga', sub: 'Post-college · comfy clothes → warm water · 10–15m', zone: 'Desk & bag', rest: false },
+    { name: 'Weekday Strength', sub: 'Post-college · 2m warm-up + bridge + 3 moves · 15–20m', zone: 'Floor sweep / dust', rest: false },
+    { name: 'Planned Rest Day', sub: 'Mid-week recovery · optional posture stretch only', zone: 'Shelves & trash', rest: true },
+    { name: 'Weekday Strength', sub: 'Post-college · 2m warm-up + bridge + 3 moves · 15–20m', zone: 'Desk & bag', rest: false },
+    { name: 'Beginner Yoga', sub: 'Post-college · 5-pose loop or 1 saved flow · 10–15m', zone: 'Floor sweep / dust', rest: false },
+    { name: 'Cardio & Stamina Walk', sub: '~4:30–6:30 PM · 20–30m brisk walk + stretch', zone: 'Shelves & trash', rest: false }
+  ];
+
+  const GOALS_MAP = [
+    { cat: 'Master Rule', title: 'Be patient & love myself', detail: 'Neutral resets on missed days; partial credit always counts.', status: 'Active' },
+    { cat: 'Daily Anchors', title: 'Beginner strength training', detail: 'Evening-only zero-equipment plan: Push-up Bridge + 3 rotating moves (Sun/Tue/Thu).', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Beginner yoga', detail: 'Mon & Fri 10–15m evening 5-pose loop or 1 saved beginner flow.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Cardio & stamina', detail: '~45–60 min/wk brisk walking (Sat late aft + optional Sun walk).', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Warm-up & posture breaks', detail: '2m pre-strength warm-up + 60–90s laptop posture resets 1–2×/day.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Eat healthy (dairy-free, no fridge)', detail: 'Filter canteen/mess; single-day protein dinner 7–8 PM; Sun dry prep.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Warm-water hydration', detail: '5 warm-water cues (~350–400 mL each ≈ 1.75–2.0 L/day) via insulated flask.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Food & caffeine boundaries', detail: 'Dairy-free snack jars; step down 2nd coffee toward ~2:30–3:30 PM.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Sleep window', detail: '~10–11 PM → ~6–7 AM (~7–9 hrs) with ~9:15 PM wind-down buffer.', status: 'Notes' },
+    { cat: 'Daily Anchors', title: 'Rest & heavy-fatigue pause', detail: 'Wednesday rest + full pause without guilt on heavy-fatigue/period days.', status: 'Notes' },
+    { cat: 'Daily Anchors', title: 'Supplements (only if needed)', detail: 'Doctor-confirmed needs only after routine blood work.', status: 'Notes' },
+    { cat: 'Daily Anchors', title: 'Routine checkups', detail: 'Blood panel (incl. dairy-free nutrients), dental & eye checks.', status: 'Notes' },
+    { cat: 'Daily Anchors', title: 'Fixed daily triggers', detail: 'Evening movement cue, 5 water cues, 8 PM closing reset, 8:15 PM study.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Simple anti-quit scoreboard', detail: 'Points (1.0 / 0.5 / 0) + Y / Partial / N weekly check-ins.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Train brain: strong & positive', detail: '60-second evening line (1 handled + 1 steady) nightly.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Handle hard situations', detail: 'Paper dump spiral reset (control vs. parked; late-night park after 9:15 PM).', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Be comfortable with yourself', detail: 'Screen-free quiet pockets: 3 min/day Wks 1–2 → 5 min Wks 3–4.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Read more (1 book/month)', detail: '2-book physical pairing: cozy pre-bed (5–10p) + 2nd book Sun after lunch.', status: 'Locked' },
+    { cat: 'Daily Anchors', title: 'Disciplined schedule & chores', detail: '10–15 min post-dinner closing reset (cooker/dishes + 5m zone sweep).', status: 'Locked' },
+    { cat: 'Short-Cycle Projects', title: 'Quantum computing research sprint', detail: 'Mon–Fri 30–45m (8:15 PM) + Sun 60m synthesis; daily study lab log.', status: 'Locked' },
+    { cat: 'Short-Cycle Projects', title: 'Summarize research papers', detail: 'On-demand paper summary log (core claim, math/method, testable idea).', status: 'Locked' },
+    { cat: 'Short-Cycle Projects', title: 'AI YouTube channels & skills', detail: '1 explainer/wk + 1 song/poem video/mo + Keep/Park/Drop AI tools log.', status: 'Locked' },
+    { cat: 'Calendar Locks', title: 'Saving, investment & monthly budget', detail: '₹10,000/mo saving + separate investment + 9-category daily-wired budget.', status: 'Locked' },
+    { cat: 'Calendar Locks', title: 'Social networking', detail: 'Kept off-app by choice — managed via phone calendar reminders.', status: 'Phone Calendar' },
+    { cat: 'Calendar Locks', title: 'Family relations', detail: 'Kept off-app by choice — managed via phone calendar reminders.', status: 'Phone Calendar' },
+    { cat: 'Calendar Locks', title: 'Travel more (sinking fund)', detail: 'Short trip q2–3 mo (~₹5k) + long trip q6 mo (~₹18k) + travel history.', status: 'Locked' },
+    { cat: 'Controlled Curiosity', title: 'Explore more hobbies', detail: 'Portable, low-effort 2-week mostly free trials + spark parking.', status: 'Locked' }
+  ];
+
+  function isoToday() {
+    const d = new Date();
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
+
+  function isoMonth() {
+    return isoToday().slice(0, 7);
+  }
+
+  function defaultState() {
+    return {
+      splashSeen: false,
+      cycleStart: '2027-01-03',
+      selectedDayIdx: 0,
+      days: {},
+      mentalLogs: [],
+      qcLogs: [],
+      paperLogs: [],
+      aiLogs: [],
+      ytChecks: [false, false, false, false, false],
+      activeBooks: [
+        { slot: 'Cozy Comfort Read (Bedside)', title: '', startDate: '', curPage: 0, totalPages: 0 },
+        { slot: 'Second Book (Sun After Lunch)', title: '', startDate: '', curPage: 0, totalPages: 0 }
+      ],
+      bookHistory: [],
+      hobbies: [],
+      sparks: [],
+      selectedMonth: isoMonth(),
+      budgets: {},
+      expenses: [],
+      travelSaved: 0,
+      travelTarget: 56000,
+      trips: []
+    };
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      const parsed = JSON.parse(raw);
+      return Object.assign(defaultState(), parsed);
+    } catch (e) {
+      return defaultState();
+    }
+  }
+
+  let state = loadState();
+  let curTab = 'today';
+  let curLabsSub = 'qc';
+  let curMoneySub = 'budget';
+  let mentalFilter = 'all';
+  let aiFilter = 'All';
+  let mapFilter = 'All';
+  let spendCatFilter = 'All';
+
+  // Timer state
+  let timerSec = 900;
+  let timerId = null;
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function fmtINR(n) {
+    const v = Number(n) || 0;
+    return '₹' + Math.round(v).toLocaleString('en-IN');
+  }
+
+  function parseISODate(str) {
+    const parts = (str || '2027-01-03').split('-').map(Number);
+    return new Date(parts[0], (parts[1] || 1) - 1, parts[2] || 1);
+  }
+
+  function addDays(iso, offset) {
+    const d = parseISODate(iso);
+    d.setDate(d.getDate() + offset);
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return { iso: `${y}-${m}-${day}`, dateObj: d };
+  }
+
+  function fmtShortDate(iso) {
+    if (!iso) return '';
+    const d = parseISODate(iso);
+    return d.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._tid);
+    t._tid = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  function getDayObj(idx) {
+    if (!state.days[idx]) {
+      state.days[idx] = { move: '', walk: '', posture: '', fuel: '', mugs: 0, coffee: '', mental: '', read: '', reset: '', energy: '', note: '' };
+    }
+    return state.days[idx];
+  }
+
+  function getMonthBudget(ym) {
+    if (!state.budgets[ym]) {
+      const plans = {};
+      BUDGET_CATEGORIES.forEach(c => plans[c] = 0);
+      state.budgets[ym] = { income: 0, saving: 10000, invest: 0, travelFund: 4700, plans };
+    }
+    return state.budgets[ym];
+  }
+
+  // Splash
+  window.dismissSplash = function() {
+    state.splashSeen = true;
+    saveState();
+    document.getElementById('splash').classList.add('hidden');
+  };
+  window.showSplashAgain = function() {
+    document.getElementById('splash').classList.remove('hidden');
+  };
+
+  // Tab switching
+  window.switchTab = function(tab, sub) {
+    curTab = tab;
+    ['today', 'progress', 'labs', 'money'].forEach(t => {
+      document.getElementById('scr-' + t).classList.toggle('active', t === tab);
+      document.getElementById('nav-' + t).classList.toggle('active', t === tab);
+    });
+    if (tab === 'labs' && sub) switchLabsSub(sub);
+    if (tab === 'money' && sub) switchMoneySub(sub);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    renderAll();
+  };
+
+  window.switchLabsSub = function(sub) {
+    curLabsSub = sub;
+    ['qc', 'ai', 'books', 'hobbies'].forEach(s => {
+      document.getElementById('ltab-' + s).classList.toggle('active', s === sub);
+      document.getElementById('lview-' + s).style.display = s === sub ? 'block' : 'none';
+    });
+  };
+
+  window.switchMoneySub = function(sub) {
+    curMoneySub = sub;
+    ['budget', 'spend', 'travel'].forEach(s => {
+      document.getElementById('btab-' + s).classList.toggle('active', s === sub);
+      document.getElementById('bview-' + s).style.display = s === sub ? 'block' : 'none';
+    });
+  };
+
+  window.toggleDrawer = function(id) {
+    const el = document.getElementById(id);
+    const ic = document.getElementById(id + '-ic');
+    const open = el.classList.toggle('open');
+    if (ic) ic.textContent = open ? '−' : '+';
+  };
+
+  // Day navigation
+  window.shiftDay = function(delta) {
+    let n = state.selectedDayIdx + delta;
+    if (n < 0) n = 0;
+    if (n > 27) n = 27;
+    state.selectedDayIdx = n;
+    saveState();
+    renderToday();
+  };
+
+  window.jumpToDay = function(idx) {
+    state.selectedDayIdx = idx;
+    saveState();
+    switchTab('today');
+  };
+
+  window.changeCycleStart = function(val) {
+    if (!val) return;
+    state.cycleStart = val;
+    saveState();
+    renderAll();
+    showToast('Cycle start date updated');
+  };
+
+  window.setDayField = function(field, val) {
+    const d = getDayObj(state.selectedDayIdx);
+    if (['move','fuel','mental','read','reset','energy'].includes(field) && d[field] === val) {
+      d[field] = '';
+    } else {
+      d[field] = val;
+    }
+    saveState();
+    renderToday();
+  };
+
+  window.setMugs = function(n) {
+    const d = getDayObj(state.selectedDayIdx);
+    d.mugs = (d.mugs === n) ? n - 1 : n;
+    saveState();
+    renderToday();
+  };
+
+  window.toggleCoffee = function() {
+    const d = getDayObj(state.selectedDayIdx);
+    d.coffee = d.coffee === 'Y' ? 'N' : (d.coffee === 'N' ? '' : 'Y');
+    saveState();
+    renderToday();
+  };
+
+  // Closing Timer
+  function renderTimer() {
+    const m = String(Math.floor(timerSec / 60)).padStart(2, '0');
+    const s = String(timerSec % 60).padStart(2, '0');
+    document.getElementById('reset-timer').textContent = `${m}:${s}`;
+    document.getElementById('timer-toggle-btn').textContent = timerId ? 'Pause' : 'Start';
+  }
+  window.toggleResetTimer = function() {
+    if (timerId) {
+      clearInterval(timerId); timerId = null; renderTimer(); return;
+    }
+    timerId = setInterval(() => {
+      if (timerSec > 0) { timerSec--; renderTimer(); }
+      else {
+        clearInterval(timerId); timerId = null; renderTimer();
+        showToast('15-min closing reset done — stop guilt-free!');
+      }
+    }, 1000);
+    renderTimer();
+  };
+  window.resetClosingTimer = function() {
+    clearInterval(timerId); timerId = null; timerSec = 900; renderTimer();
+  };
+
+  // Mental Grounding modes
+  window.switchMentalMode = function(mode) {
+    ['line', 'dump', 'hist'].forEach(m => {
+      document.getElementById('mtab-' + m).classList.toggle('active', m === mode);
+      document.getElementById('mview-' + m).style.display = m === mode ? 'block' : 'none';
+    });
+    if (mode === 'hist') renderMentalHistory();
+  };
+
+  window.jumpToPaperDump = function() {
+    switchTab('today');
+    const dr = document.getElementById('dr-mental');
+    if (!dr.classList.contains('open')) toggleDrawer('dr-mental');
+    switchMentalMode('dump');
+    setTimeout(() => dr.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+  };
+
+  window.saveEveningLine = function() {
+    const handled = document.getElementById('ml-handled').value.trim();
+    const steady = document.getElementById('ml-steady').value.trim();
+    if (!handled && !steady) { showToast('Write at least a few words first'); return; }
+    state.mentalLogs.unshift({
+      id: Date.now(), type: 'line', date: isoToday(),
+      handled, steady
+    });
+    const d = getDayObj(state.selectedDayIdx);
+    if (!d.mental) d.mental = 'Y';
+    document.getElementById('ml-handled').value = '';
+    document.getElementById('ml-steady').value = '';
+    saveState();
+    renderToday();
+    renderMentalHistory();
+    showToast('Evening line saved');
+  };
+
+  window.savePaperDump = function() {
+    const title = document.getElementById('md-title').value.trim();
+    const control = document.getElementById('md-control').value.trim();
+    const parked = document.getElementById('md-parked').value.trim();
+    const latePark = document.getElementById('md-late').checked;
+    if (!title && !control && !parked) { showToast('Add a quick note to park on paper'); return; }
+    state.mentalLogs.unshift({
+      id: Date.now(), type: 'dump', date: isoToday(),
+      title: title || 'Paper Dump Reset', control, parked, latePark
+    });
+    document.getElementById('md-title').value = '';
+    document.getElementById('md-control').value = '';
+    document.getElementById('md-parked').value = '';
+    document.getElementById('md-late').checked = false;
+    saveState();
+    renderToday();
+    renderMentalHistory();
+    showToast(latePark ? 'Parked for after 10 AM tomorrow' : 'Paper dump saved');
+  };
+
+  window.setMentalFilter = function(f) {
+    mentalFilter = f;
+    ['all','line','dump'].forEach(x => document.getElementById('mf-' + x).classList.toggle('active', x === f));
+    renderMentalHistory();
+  };
+
+  window.deleteMentalLog = function(id) {
+    state.mentalLogs = state.mentalLogs.filter(x => x.id !== id);
+    saveState(); renderToday(); renderMentalHistory();
+  };
+
+  function renderMentalHistory() {
+    const wrap = document.getElementById('mental-hist-list');
+    const items = state.mentalLogs.filter(x => mentalFilter === 'all' || x.type === mentalFilter);
+    if (!items.length) {
+      wrap.innerHTML = '<div class="empty-state">No entries yet. Write a 60-sec evening line or paper dump whenever needed.</div>';
+      return;
+    }
+    wrap.innerHTML = items.map(it => {
+      if (it.type === 'line') {
+        return `<div class="entry-item">
+          <div class="entry-top">
+            <div><span class="badge b-ok">60-Sec Line</span> <span class="entry-date">${esc(fmtShortDate(it.date))}</span></div>
+            <button class="entry-del" onclick="deleteMentalLog(${it.id})">&times;</button>
+          </div>
+          <div class="entry-body">
+            ${it.handled ? `<p><strong>Handled:</strong> ${esc(it.handled)}</p>` : ''}
+            ${it.steady ? `<p><strong>Steady:</strong> ${esc(it.steady)}</p>` : ''}
+          </div>
+        </div>`;
+      }
+      return `<div class="entry-item">
+        <div class="entry-top">
+          <div>
+            <span class="badge b-info">Paper Dump</span>
+            ${it.latePark ? '<span class="badge b-warn">After 10 AM</span>' : ''}
+            <span class="entry-date">${esc(fmtShortDate(it.date))}</span>
+          </div>
+          <button class="entry-del" onclick="deleteMentalLog(${it.id})">&times;</button>
+        </div>
+        <div class="entry-title" style="margin-bottom:4px;">${esc(it.title)}</div>
+        <div class="entry-body">
+          ${it.control ? `<p><strong>Control / 10m step:</strong> ${esc(it.control)}</p>` : ''}
+          ${it.parked ? `<p><strong>Parked:</strong> ${esc(it.parked)}</p>` : ''}
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  // Render Today
+  function renderToday() {
+    const idx = state.selectedDayIdx;
+    const { iso, dateObj } = addDays(state.cycleStart, idx);
+    const dow = dateObj.getDay();
+    const slot = WEEKDAY_SLOTS[dow];
+    const d = getDayObj(idx);
+
+    document.getElementById('today-date-lbl').textContent = `Day ${idx + 1} · ${fmtShortDate(iso)}`;
+    document.getElementById('today-slot-lbl').textContent = slot.name;
+    document.getElementById('today-cycle-pill').textContent = `Wk ${Math.floor(idx / 7) + 1} · Day ${idx + 1}/28`;
+    document.getElementById('mv-title').textContent = slot.name;
+    document.getElementById('mv-sub').textContent = slot.sub;
+    document.getElementById('zone-badge').textContent = slot.zone;
+
+    const mvPts = d.move === 'Full' ? 1.0 : (d.move === 'Partial' ? 0.5 : 0);
+    document.getElementById('mv-pts-badge').textContent = d.move === 'Rest' ? 'Rest' : `${mvPts.toFixed(1)} pt`;
+
+    ['Full','Partial','Rest','Missed'].forEach(st => {
+      const b = document.getElementById('mv-' + st);
+      b.className = 'g-pill';
+      if (d.move === st) {
+        if (st === 'Full') b.classList.add('active-ok');
+        else if (st === 'Partial') b.classList.add('active-warn');
+        else if (st === 'Rest') b.classList.add('active-info');
+        else b.classList.add('active-miss');
+      }
+    });
+
+    document.getElementById('in-walk').value = d.walk;
+    document.getElementById('in-posture').value = d.posture;
+
+    [['fu', d.fuel], ['rs', d.reset], ['rd', d.read], ['mh', d.mental]].forEach(([pre, val]) => {
+      ['Y','Partial','N'].forEach(st => {
+        const b = document.getElementById(`${pre}-${st}`);
+        b.className = 'g-pill';
+        if (val === st) {
+          if (st === 'Y') b.classList.add('active-ok');
+          else if (st === 'Partial') b.classList.add('active-warn');
+          else b.classList.add('active-miss');
+        }
+      });
+    });
+
+    // Water mugs
+    const mugWrap = document.getElementById('mug-row');
+    mugWrap.innerHTML = [1,2,3,4,5].map(n =>
+      `<button class="mug-btn ${d.mugs >= n ? 'filled' : ''}" onclick="setMugs(${n})">${n}</button>`
+    ).join('');
+    const estL = ((d.mugs || 0) * 0.375).toFixed(2);
+    document.getElementById('mug-liters').textContent = `${d.mugs || 0} / 5 warm mugs (~${estL} L)`;
+    document.getElementById('btn-coffee').textContent = `Coffee ≤ Cutoff: ${d.coffee || '—'}`;
+    document.getElementById('coffee-badge').textContent = d.coffee === 'Y' ? 'Coffee OK' : (d.coffee === 'N' ? 'Late Cup' : 'Coffee?');
+
+    // Energy & Note
+    [1,2,3,4,5].forEach(n => {
+      const b = document.getElementById('en-' + n);
+      b.className = 'g-pill' + (d.energy === n ? ' active-info' : '');
+    });
+    document.getElementById('in-note').value = d.note || '';
+
+    // Reading hint
+    const b0 = state.activeBooks[0].title;
+    const b1 = state.activeBooks[1].title;
+    document.getElementById('today-book-hint').textContent = (b0 || b1)
+      ? `Bedside: ${b0 || 'Set title'} · Sun: ${b1 || 'Set title'}`
+      : 'Cozy comfort read pre-bed · Second book Sun after lunch';
+
+    document.getElementById('mental-cnt-badge').textContent = `${state.mentalLogs.length} logs`;
+
+    // Progress ring calculation (4 pillars = 100%)
+    let score = 0;
+    if (d.move === 'Full' || d.move === 'Rest') score += 25;
+    else if (d.move === 'Partial') score += 15;
+    if (d.fuel === 'Y') score += 25; else if (d.fuel === 'Partial') score += 15;
+    if (d.mental === 'Y') score += 25; else if (d.mental === 'Partial') score += 15;
+    let rr = 0;
+    if (d.read === 'Y') rr += 12.5; else if (d.read === 'Partial') rr += 7.5;
+    if (d.reset === 'Y') rr += 12.5; else if (d.reset === 'Partial') rr += 7.5;
+    score += rr;
+    const pct = Math.round(score);
+    const circ = 301.6;
+    document.getElementById('ring-arc').style.strokeDashoffset = (circ * (1 - pct / 100)).toFixed(1);
+    document.getElementById('ring-pct').textContent = pct + '%';
+
+    document.getElementById('leg-move').textContent = d.move || '—';
+    document.getElementById('leg-fuel').textContent = d.fuel ? `${d.fuel} (${d.mugs || 0}m)` : `${d.mugs || 0} mugs`;
+    document.getElementById('leg-mental').textContent = d.mental || '—';
+    document.getElementById('leg-rr').textContent = `${d.read || '—'} / ${d.reset || '—'}`;
+
+    renderMentalHistory();
+  }
+
+  // Render Progress
+  function renderProgress() {
+    document.getElementById('cycle-start-in').value = state.cycleStart;
+
+    let totPts = 0, totWalk = 0, fuelDays = 0, mentalDays = 0, readDays = 0, resetDays = 0;
+    let mugSum = 0, mugCnt = 0;
+    const wkPts = [0, 0, 0, 0];
+
+    for (let i = 0; i < 28; i++) {
+      const d = state.days[i] || {};
+      const pts = d.move === 'Full' ? 1.0 : (d.move === 'Partial' ? 0.5 : 0);
+      totPts += pts;
+      wkPts[Math.floor(i / 7)] += pts;
+      totWalk += Number(d.walk) || 0;
+      if (d.fuel === 'Y' || d.fuel === 'Partial') fuelDays++;
+      if (d.mental === 'Y' || d.mental === 'Partial') mentalDays++;
+      if (d.read === 'Y' || d.read === 'Partial') readDays++;
+      if (d.reset === 'Y' || d.reset === 'Partial') resetDays++;
+      if (d.mugs > 0) { mugSum += d.mugs; mugCnt++; }
+    }
+
+    document.getElementById('kp-move').textContent = `${totPts.toFixed(1)} / 24`;
+    document.getElementById('kp-walk').textContent = `${totWalk} m`;
+    document.getElementById('kp-fuel').textContent = `${fuelDays} / 28`;
+    document.getElementById('kp-mugs').textContent = mugCnt ? `Avg ${(mugSum / mugCnt).toFixed(1)} mugs (~${((mugSum / mugCnt) * 0.375).toFixed(2)} L)` : 'Avg warm mugs: —';
+    document.getElementById('kp-anchors').textContent = `${mentalDays} · ${readDays} · ${resetDays}`;
+
+    // SVG Weekly Bar Chart
+    const svgBars = wkPts.map((v, idx) => {
+      const x = 32 + idx * 78;
+      const h = Math.min(82, (v / 6.0) * 82);
+      const y = 96 - h;
+      return `
+        <rect x="${x}" y="14" width="38" height="82" rx="8" fill="#EEF1FC"></rect>
+        <rect x="${x}" y="${y.toFixed(1)}" width="38" height="${h.toFixed(1)}" rx="8" fill="url(#barGrad)"></rect>
+        <text x="${x + 19}" y="${Math.max(12, y - 4).toFixed(1)}" text-anchor="middle" font-size="11" font-weight="700" fill="#1E38B8">${v.toFixed(1)}</text>
+        <text x="${x + 19}" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#5D6788">Wk ${idx + 1}</text>`;
+    }).join('');
+
+    document.getElementById('chart-weekly-move').innerHTML = `
+      <svg viewBox="0 0 340 124" width="100%" height="124">
+        <defs><linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9B7CEB"/><stop offset="100%" stop-color="#3153D8"/></linearGradient></defs>
+        <line x1="16" y1="34.5" x2="324" y2="34.5" stroke="#B5C2F5" stroke-dasharray="4 4" stroke-width="1"></line>
+        <text x="324" y="31" text-anchor="end" font-size="9.5" font-weight="700" fill="#6F7DA6">4.5 min</text>
+        ${svgBars}
+      </svg>`;
+
+    // Pillars Bars
+    const pillars = [
+      ['Fuel & Warm Water', fuelDays],
+      ['Mental Grounding', mentalDays],
+      ['Physical Reading', readDays],
+      ['Post-Dinner Reset', resetDays]
+    ];
+    document.getElementById('pillar-bars').innerHTML = pillars.map(([lbl, cnt]) => {
+      const pct = Math.min(100, Math.round((cnt / 28) * 100));
+      return `<div style="margin-bottom:10px;">
+        <div class="row-between" style="font-size:12px;margin-bottom:4px;">
+          <strong>${lbl}</strong><span style="color:var(--ink-soft);font-weight:700;">${cnt} / 28 (${pct}%)</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill ${cnt >= 18 ? 'ok' : ''}" style="width:${pct}%"></div></div>
+      </div>`;
+    }).join('');
+
+    // 28-Day Grid
+    const dows = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+    let calHtml = dows.map(x => `<div class="cal-dow">${x}</div>`).join('');
+    for (let i = 0; i < 28; i++) {
+      const d = state.days[i] || {};
+      const stCls = d.move === 'Full' ? 'st-full' : (d.move === 'Partial' ? 'st-part' : (d.move === 'Rest' ? 'st-rest' : (d.move === 'Missed' ? 'st-miss' : '')));
+      const selCls = i === state.selectedDayIdx ? ' sel' : '';
+      const sub = d.move ? d.move.slice(0, 4) : (d.fuel || '·');
+      calHtml += `<div class="cal-cell ${stCls}${selCls}" onclick="jumpToDay(${i})">
+        <div class="cal-dnum">D${i + 1}</div>
+        <div class="cal-dsub">${esc(sub)}</div>
+      </div>`;
+    }
+    document.getElementById('cal-grid').innerHTML = calHtml;
+
+    // Goals Master Map
+    const cats = ['All', 'Master Rule', 'Daily Anchors', 'Short-Cycle Projects', 'Calendar Locks', 'Controlled Curiosity'];
+    document.getElementById('map-filter-row').innerHTML = cats.map(c =>
+      `<button class="chip ${mapFilter === c ? 'active' : ''}" onclick="setMapFilter('${c}')">${c}</button>`
+    ).join('');
+
+    const filtered = GOALS_MAP.filter(g => mapFilter === 'All' || g.cat === mapFilter);
+    document.getElementById('goals-map-list').innerHTML = filtered.map(g => {
+      const bCls = g.status === 'Locked' ? 'b-ok' : (g.status === 'Active' ? 'b-info' : (g.status === 'Phone Calendar' ? 'b-gray' : 'b-warn'));
+      return `<div class="entry-item">
+        <div class="entry-top">
+          <div class="entry-title">${esc(g.title)}</div>
+          <span class="badge ${bCls}">${esc(g.status)}</span>
+        </div>
+        <div class="entry-body">${esc(g.detail)}</div>
+      </div>`;
+    }).join('');
+  }
+
+  window.setMapFilter = function(c) { mapFilter = c; renderProgress(); };
+
+  // ==================== LABS & PLAY ====================
+  window.saveQcLog = function() {
+    const topic = document.getElementById('qc-topic').value.trim();
+    const learn = document.getElementById('qc-learn').value.trim();
+    if (!topic && !learn) { showToast('Enter a topic or what you learned'); return; }
+    state.qcLogs.unshift({
+      id: Date.now(),
+      date: document.getElementById('qc-date').value || isoToday(),
+      min: Number(document.getElementById('qc-min').value) || 0,
+      topic: topic || 'Quantum Study',
+      learn,
+      excite: document.getElementById('qc-excite').value.trim(),
+      next: document.getElementById('qc-next').value.trim(),
+      status: document.getElementById('qc-status').value
+    });
+    ['qc-topic','qc-learn','qc-excite','qc-next','qc-min'].forEach(id => document.getElementById(id).value = '');
+    saveState(); closeModal('m-qc'); renderLabs(); showToast('Quantum study logged');
+  };
+  window.delQc = function(id) { state.qcLogs = state.qcLogs.filter(x => x.id !== id); saveState(); renderLabs(); };
+
+  window.savePaper = function() {
+    const title = document.getElementById('pp-title').value.trim();
+    const claim = document.getElementById('pp-claim').value.trim();
+    if (!title) { showToast('Enter the paper title'); return; }
+    state.paperLogs.unshift({
+      id: Date.now(),
+      date: document.getElementById('pp-date').value || isoToday(),
+      title, claim,
+      method: document.getElementById('pp-method').value.trim(),
+      gap: document.getElementById('pp-gap').value.trim()
+    });
+    ['pp-title','pp-claim','pp-method','pp-gap'].forEach(id => document.getElementById(id).value = '');
+    saveState(); closeModal('m-paper'); renderLabs(); showToast('Paper summary saved');
+  };
+  window.delPaper = function(id) { state.paperLogs = state.paperLogs.filter(x => x.id !== id); saveState(); renderLabs(); };
+
+  window.toggleYtCheck = function(i) {
+    state.ytChecks[i] = !state.ytChecks[i];
+    saveState(); renderLabs();
+  };
+
+  window.saveAiLog = function() {
+    const tool = document.getElementById('ai-tool').value.trim();
+    if (!tool) { showToast('Enter the AI tool name'); return; }
+    state.aiLogs.unshift({
+      id: Date.now(),
+      date: document.getElementById('ai-date').value || isoToday(),
+      tool,
+      out: document.getElementById('ai-out').value.trim(),
+      learn: document.getElementById('ai-learn').value.trim(),
+      excite: document.getElementById('ai-excite').value.trim(),
+      verdict: document.getElementById('ai-verdict').value,
+      next: document.getElementById('ai-next').value.trim()
+    });
+    ['ai-tool','ai-out','ai-learn','ai-excite','ai-next'].forEach(id => document.getElementById(id).value = '');
+    saveState(); closeModal('m-ai'); renderLabs(); showToast('AI tool logged');
+  };
+  window.delAi = function(id) { state.aiLogs = state.aiLogs.filter(x => x.id !== id); saveState(); renderLabs(); };
+  window.setAiFilter = function(f) {
+    aiFilter = f;
+    ['All','Keep','Park','Drop'].forEach(x => document.getElementById('aif-' + x).classList.toggle('active', x === f));
+    renderLabs();
+  };
+
+  // Active Books
+  window.updateActiveBook = function(idx, field, val) {
+    state.activeBooks[idx][field] = (field === 'curPage' || field === 'totalPages') ? (Number(val) || 0) : val;
+    saveState(); renderBooks(); renderToday();
+  };
+  window.bumpBookPage = function(idx, delta) {
+    const b = state.activeBooks[idx];
+    b.curPage = Math.max(0, (Number(b.curPage) || 0) + delta);
+    if (b.totalPages > 0 && b.curPage > b.totalPages) b.curPage = b.totalPages;
+    saveState(); renderBooks();
+    showToast(`+${delta} pages logged`);
+  };
+  window.finishActiveBook = function(idx, status) {
+    const b = state.activeBooks[idx];
+    if (!b.title.trim()) { showToast('Enter a book title first'); return; }
+    state.bookHistory.unshift({
+      id: Date.now(),
+      title: b.title.trim(),
+      date: isoToday(),
+      pages: b.totalPages || b.curPage || 0,
+      status,
+      note: `Moved from ${b.slot}`
+    });
+    b.title = ''; b.startDate = ''; b.curPage = 0; b.totalPages = 0;
+    saveState(); renderBooks(); renderToday();
+    showToast(status === 'Completed' ? 'Book moved to Completed History!' : 'Book moved to History (guilt-free)');
+  };
+  window.saveFinishedBook = function() {
+    const title = document.getElementById('bd-title').value.trim();
+    if (!title) { showToast('Enter the book title'); return; }
+    state.bookHistory.unshift({
+      id: Date.now(),
+      title,
+      date: document.getElementById('bd-date').value || isoToday(),
+      pages: Number(document.getElementById('bd-pages').value) || 0,
+      status: document.getElementById('bd-status').value,
+      note: document.getElementById('bd-note').value.trim()
+    });
+    ['bd-title','bd-pages','bd-note'].forEach(id => document.getElementById(id).value = '');
+    saveState(); closeModal('m-book-done'); renderBooks(); showToast('Added to Book History');
+  };
+  window.delBookHist = function(id) { state.bookHistory = state.bookHistory.filter(x => x.id !== id); saveState(); renderBooks(); };
+
+  // Hobbies
+  window.saveHobby = function() {
+    const name = document.getElementById('hb-name').value.trim();
+    if (!name) { showToast('Enter a hobby name'); return; }
+    state.hobbies.unshift({
+      id: Date.now(),
+      name,
+      date: document.getElementById('hb-date').value || isoToday(),
+      win: document.getElementById('hb-win').value.trim() || '2 weeks',
+      cost: Number(document.getElementById('hb-cost').value) || 0,
+      fun: document.getElementById('hb-fun').value,
+      tried: document.getElementById('hb-tried').value.trim(),
+      status: document.getElementById('hb-status').value
+    });
+    ['hb-name','hb-tried'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('hb-cost').value = '0';
+    document.getElementById('hb-fun').value = '';
+    saveState(); closeModal('m-hobby'); renderLabs(); showToast('Hobby trial saved');
+  };
+  window.completeHobby = function(id, verdict) {
+    const h = state.hobbies.find(x => x.id === id);
+    if (h) { h.status = verdict; saveState(); renderLabs(); showToast(`Moved to Hobby History (${verdict})`); }
+  };
+  window.delHobby = function(id) { state.hobbies = state.hobbies.filter(x => x.id !== id); saveState(); renderLabs(); };
+
+  window.addSpark = function() {
+    const el = document.getElementById('spark-in');
+    const txt = el.value.trim();
+    if (!txt) return;
+    state.sparks.unshift({ id: Date.now(), text: txt });
+    el.value = ''; saveState(); renderLabs();
+  };
+  window.delSpark = function(id) { state.sparks = state.sparks.filter(x => x.id !== id); saveState(); renderLabs(); };
+
+  function renderBooks() {
+    document.getElementById('active-books-wrap').innerHTML = state.activeBooks.map((b, i) => {
+      const pct = b.totalPages > 0 ? Math.min(100, Math.round((b.curPage / b.totalPages) * 100)) : 0;
+      return `<div class="entry-item" style="background:#FFFFFF;">
+        <div class="row-between" style="margin-bottom:6px;">
+          <span class="badge b-info">${esc(b.slot)}</span>
+          <span style="font-size:11.5px;font-weight:800;color:var(--cobalt-deep);">${pct}%</span>
+        </div>
+        <div class="f-row"><input class="f-in" placeholder="Enter book title..." value="${esc(b.title)}" onchange="updateActiveBook(${i},'title',this.value)" /></div>
+        <div class="f-grid" style="margin-bottom:8px;">
+          <div><label class="f-lbl">Current Page</label><input type="number" class="f-in" value="${b.curPage || ''}" placeholder="0" onchange="updateActiveBook(${i},'curPage',this.value)" /></div>
+          <div><label class="f-lbl">Total Pages</label><input type="number" class="f-in" value="${b.totalPages || ''}" placeholder="250" onchange="updateActiveBook(${i},'totalPages',this.value)" /></div>
+        </div>
+        <div class="bar-track" style="margin-bottom:9px;"><div class="bar-fill" style="width:${pct}%"></div></div>
+        <div class="pill-row">
+          <button class="btn-soft btn-xs" onclick="bumpBookPage(${i},5)">+5 pg</button>
+          <button class="btn-soft btn-xs" onclick="bumpBookPage(${i},10)">+10 pg</button>
+          <button class="btn-primary btn-xs" style="flex:1" onclick="finishActiveBook(${i},'Completed')">Mark Completed</button>
+          <button class="btn-soft btn-xs" onclick="finishActiveBook(${i},'Paused / DNF')">DNF</button>
+        </div>
+      </div>`;
+    }).join('');
+
+    const doneCount = state.bookHistory.filter(x => x.status === 'Completed').length;
+    document.getElementById('books-done-sub').textContent = `${doneCount} completed · ${state.bookHistory.length} total in history`;
+    const hw = document.getElementById('books-hist-list');
+    if (!state.bookHistory.length) {
+      hw.innerHTML = '<div class="empty-state">No finished books logged yet. Mark an active book completed or tap "+ Add Finished".</div>';
+    } else {
+      hw.innerHTML = state.bookHistory.map(b => `
+        <div class="entry-item">
+          <div class="entry-top">
+            <div class="entry-title">${esc(b.title)}</div>
+            <button class="entry-del" onclick="delBookHist(${b.id})">&times;</button>
+          </div>
+          <div style="margin-bottom:4px;">
+            <span class="badge ${b.status === 'Completed' ? 'b-ok' : 'b-warn'}">${esc(b.status)}</span>
+            <span class="entry-date">${esc(fmtShortDate(b.date))}${b.pages ? ` · ${b.pages} pg` : ''}</span>
+          </div>
+          ${b.note ? `<div class="entry-body">${esc(b.note)}</div>` : ''}
+        </div>`).join('');
+    }
+  }
+
+  function renderLabs() {
+    // QC Study List
+    const qcw = document.getElementById('qc-list');
+    if (!state.qcLogs.length) {
+      qcw.innerHTML = '<div class="empty-state">Empty study log — tap "+ Log Study" after your 30–45 min session.</div>';
+    } else {
+      qcw.innerHTML = state.qcLogs.map(x => `
+        <div class="entry-item">
+          <div class="entry-top">
+            <div class="entry-title">${esc(x.topic)}</div>
+            <button class="entry-del" onclick="delQc(${x.id})">&times;</button>
+          </div>
+          <div style="margin-bottom:5px;">
+            <span class="badge ${x.status === 'Y' ? 'b-ok' : (x.status === 'Partial' ? 'b-warn' : 'b-miss')}">${esc(x.status)}</span>
+            <span class="entry-date">${esc(fmtShortDate(x.date))}${x.min ? ` · ${x.min}m` : ''}</span>
+          </div>
+          <div class="entry-body">
+            ${x.learn ? `<p><strong>Learned:</strong> ${esc(x.learn)}</p>` : ''}
+            ${x.excite ? `<p><strong>Excited me:</strong> ${esc(x.excite)}</p>` : ''}
+            ${x.next ? `<p><strong>Next test:</strong> ${esc(x.next)}</p>` : ''}
+          </div>
+        </div>`).join('');
+    }
+
+    // Papers List
+    const ppw = document.getElementById('paper-list');
+    if (!state.paperLogs.length) {
+      ppw.innerHTML = '<div class="empty-state">No research papers added yet. Log a summary whenever you read one at your convenience.</div>';
+    } else {
+      ppw.innerHTML = state.paperLogs.map(p => `
+        <div class="entry-item">
+          <div class="entry-top">
+            <div class="entry-title">${esc(p.title)}</div>
+            <button class="entry-del" onclick="delPaper(${p.id})">&times;</button>
+          </div>
+          <div class="entry-date" style="margin-bottom:5px;">${esc(fmtShortDate(p.date))}</div>
+          <div class="entry-body">
+            ${p.claim ? `<p><strong>Core claim:</strong> ${esc(p.claim)}</p>` : ''}
+            ${p.method ? `<p><strong>Math / Method:</strong> ${esc(p.method)}</p>` : ''}
+            ${p.gap ? `<p><strong>Idea / Gap:</strong> ${esc(p.gap)}</p>` : ''}
+          </div>
+        </div>`).join('');
+    }
+
+    // YouTube monthly checks
+    const ytLbls = ['Explainer 1', 'Explainer 2', 'Explainer 3', 'Explainer 4', 'Song / Poem'];
+    const ytDone = state.ytChecks.filter(Boolean).length;
+    document.getElementById('yt-count-badge').textContent = `${ytDone} / 5`;
+    document.getElementById('yt-checks').innerHTML = ytLbls.map((l, i) =>
+      `<button class="chip ${state.ytChecks[i] ? 'active' : ''}" onclick="toggleYtCheck(${i})">${state.ytChecks[i] ? '✓ ' : ''}${l}</button>`
+    ).join('');
+
+    // AI Tools
+    const aiw = document.getElementById('ai-list');
+    const aItems = state.aiLogs.filter(x => aiFilter === 'All' || x.verdict === aiFilter);
+    if (!aItems.length) {
+      aiw.innerHTML = '<div class="empty-state">No AI tools logged yet. Tap "+ Log Tool" when you try one.</div>';
+    } else {
+      aiw.innerHTML = aItems.map(a => `
+        <div class="entry-item">
+          <div class="entry-top">
+            <div class="entry-title">${esc(a.tool)}</div>
+            <button class="entry-del" onclick="delAi(${a.id})">&times;</button>
+          </div>
+          <div style="margin-bottom:5px;">
+            <span class="badge ${a.verdict === 'Keep' ? 'b-ok' : (a.verdict === 'Park' ? 'b-warn' : 'b-miss')}">${esc(a.verdict)}</span>
+            <span class="entry-date">${esc(fmtShortDate(a.date))}${a.out ? ` · ${esc(a.out)}` : ''}</span>
+          </div>
+          <div class="entry-body">
+            ${a.learn ? `<p><strong>Learned:</strong> ${esc(a.learn)}</p>` : ''}
+            ${a.excite ? `<p><strong>Excited me:</strong> ${esc(a.excite)}</p>` : ''}
+            ${a.next ? `<p><strong>Next:</strong> ${esc(a.next)}</p>` : ''}
+          </div>
+        </div>`).join('');
+    }
+
+    renderBooks();
+
+    // Hobbies
+    const activeH = state.hobbies.filter(h => h.status === 'Active');
+    const pastH = state.hobbies.filter(h => h.status !== 'Active');
+    document.getElementById('hobby-active-list').innerHTML = activeH.length ? activeH.map(h => `
+      <div class="entry-item">
+        <div class="entry-top">
+          <div class="entry-title">${esc(h.name)}</div>
+          <button class="entry-del" onclick="delHobby(${h.id})">&times;</button>
+        </div>
+        <div class="entry-date" style="margin-bottom:5px;">${esc(fmtShortDate(h.date))} · ${esc(h.win)} · ${fmtINR(h.cost)}${h.fun ? ` · Fun ${h.fun}/5` : ''}</div>
+        ${h.tried ? `<div class="entry-body" style="margin-bottom:8px;">${esc(h.tried)}</div>` : ''}
+        <div class="pill-row">
+          <button class="btn-soft btn-xs" onclick="completeHobby(${h.id},'Keep')">Keep</button>
+          <button class="btn-soft btn-xs" onclick="completeHobby(${h.id},'Rotate Back')">Rotate Back</button>
+          <button class="btn-soft btn-xs" onclick="completeHobby(${h.id},'Retire')">Retire</button>
+        </div>
+      </div>`).join('') : '<div class="empty-state">No active hobby trial right now. Tap "+ Add Trial" whenever curiosity strikes.</div>';
+
+    document.getElementById('hobby-hist-list').innerHTML = pastH.length ? pastH.map(h => `
+      <div class="entry-item">
+        <div class="entry-top">
+          <div class="entry-title">${esc(h.name)}</div>
+          <button class="entry-del" onclick="delHobby(${h.id})">&times;</button>
+        </div>
+        <div style="margin-bottom:4px;">
+          <span class="badge ${h.status === 'Keep' ? 'b-ok' : (h.status === 'Rotate Back' ? 'b-info' : 'b-gray')}">${esc(h.status)}</span>
+          <span class="entry-date">${esc(fmtShortDate(h.date))} · ${esc(h.win)} · ${fmtINR(h.cost)}${h.fun ? ` · Fun ${h.fun}/5` : ''}</span>
+        </div>
+        ${h.tried ? `<div class="entry-body">${esc(h.tried)}</div>` : ''}
+      </div>`).join('') : '<div class="empty-state">Completed hobby trials will collect here automatically.</div>';
+
+    document.getElementById('spark-list').innerHTML = state.sparks.length ? state.sparks.map(s => `
+      <div class="row-between" style="padding:7px 10px;background:#F7F9FF;border-radius:10px;margin-bottom:6px;font-size:12.5px;">
+        <span>${esc(s.text)}</span>
+        <button class="entry-del" onclick="delSpark(${s.id})">&times;</button>
+      </div>`).join('') : '<div class="empty-state">Spark parking is empty.</div>';
+  }
+
+  // ==================== MONEY & TRAVEL ====================
+  window.changeMoneyMonth = function(val) {
+    if (!val) return;
+    state.selectedMonth = val;
+    saveState(); renderMoney();
+  };
+
+  window.setBudgetCore = function(key, val) {
+    const mb = getMonthBudget(state.selectedMonth);
+    mb[key] = Number(val) || 0;
+    saveState(); renderBudgetSummaryOnly();
+  };
+
+  window.setCatPlan = function(cat, val) {
+    const mb = getMonthBudget(state.selectedMonth);
+    mb.plans[cat] = Number(val) || 0;
+    saveState(); renderMoney();
+  };
+
+  window.saveExpense = function() {
+    const amt = Number(document.getElementById('sp-amt').value);
+    if (!amt || amt <= 0) { showToast('Enter a valid amount in ₹'); return; }
+    const date = document.getElementById('sp-date').value || isoToday();
+    const cat = document.getElementById('sp-cat').value;
+    const note = document.getElementById('sp-note').value.trim();
+    state.expenses.unshift({ id: Date.now(), date, cat, amt, note });
+    document.getElementById('sp-amt').value = '';
+    document.getElementById('sp-note').value = '';
+    state.selectedMonth = date.slice(0, 7);
+    saveState(); closeModal('m-spend'); renderMoney();
+    showToast(`Logged ${fmtINR(amt)} in ${cat}`);
+  };
+  window.delExpense = function(id) { state.expenses = state.expenses.filter(x => x.id !== id); saveState(); renderMoney(); };
+  window.setSpendCatFilter = function(c) { spendCatFilter = c; renderMoney(); };
+
+  window.setTravelSaved = function(v) { state.travelSaved = Number(v) || 0; saveState(); renderTravelBarOnly(); };
+  window.setTravelTarget = function(v) { state.travelTarget = Number(v) || 0; saveState(); renderTravelBarOnly(); };
+
+  window.saveTrip = function() {
+    const place = document.getElementById('tp-place').value.trim();
+    if (!place) { showToast('Enter destination name'); return; }
+    state.trips.unshift({
+      id: Date.now(),
+      place,
+      type: document.getElementById('tp-type').value,
+      cost: Number(document.getElementById('tp-cost').value) || 0,
+      dates: document.getElementById('tp-dates').value.trim(),
+      note: document.getElementById('tp-note').value.trim()
+    });
+    ['tp-place','tp-cost','tp-dates','tp-note'].forEach(id => document.getElementById(id).value = '');
+    saveState(); closeModal('m-trip'); renderMoney(); showToast('Trip added to Travel History');
+  };
+  window.delTrip = function(id) { state.trips = state.trips.filter(x => x.id !== id); saveState(); renderMoney(); };
+
+  function renderBudgetSummaryOnly() {
+    const ym = state.selectedMonth;
+    const mb = getMonthBudget(ym);
+    const monthExps = state.expenses.filter(e => (e.date || '').startsWith(ym));
+    const totActual = monthExps.reduce((s, e) => s + (Number(e.amt) || 0), 0);
+    const totPlanCats = BUDGET_CATEGORIES.reduce((s, c) => s + (Number(mb.plans[c]) || 0), 0);
+    const coreAlloc = (mb.saving || 0) + (mb.invest || 0) + (mb.travelFund || 0);
+    const rate = mb.income > 0 ? Math.round(((mb.saving + mb.invest) / mb.income) * 100) : null;
+
+    document.getElementById('sav-rate-badge').textContent = rate !== null ? `Save+Inv: ${rate}%` : 'Rate: —';
+    const rem = mb.income > 0 ? (mb.income - coreAlloc - totActual) : null;
+    document.getElementById('bud-summary-strip').innerHTML = `
+      <div class="row-between"><span>Core Save + Invest + Travel:</span><strong>${fmtINR(coreAlloc)}</strong></div>
+      <div class="row-between" style="margin-top:3px;"><span>9-Category Planned / Spent:</span><strong>${fmtINR(totPlanCats)} / ${fmtINR(totActual)}</strong></div>
+      ${rem !== null ? `<div class="row-between" style="margin-top:3px;"><span>Remaining Cash After Core &amp; Spend:</span><strong style="color:${rem < 0 ? '#B91C1C' : '#166534'}">${fmtINR(rem)}</strong></div>` : ''}
+    `;
+  }
+
+  function renderTravelBarOnly() {
+    const pct = state.travelTarget > 0 ? Math.min(100, Math.round((state.travelSaved / state.travelTarget) * 100)) : 0;
+    document.getElementById('tr-bar').style.width = pct + '%';
+    document.getElementById('tr-bar-lbl').innerHTML = `<span>Saved: <strong>${fmtINR(state.travelSaved)}</strong></span><span>${pct}% of ${fmtINR(state.travelTarget)}</span>`;
+  }
+
+  function renderMoney() {
+    const ym = state.selectedMonth;
+    document.getElementById('money-month-in').value = ym;
+    const mb = getMonthBudget(ym);
+
+    document.getElementById('bg-income').value = mb.income || '';
+    document.getElementById('bg-saving').value = mb.saving || '';
+    document.getElementById('bg-invest').value = mb.invest || '';
+    document.getElementById('bg-travel').value = mb.travelFund || '';
+
+    const monthExps = state.expenses.filter(e => (e.date || '').startsWith(ym));
+    const byCat = {};
+    BUDGET_CATEGORIES.forEach(c => byCat[c] = 0);
+    monthExps.forEach(e => { byCat[e.cat] = (byCat[e.cat] || 0) + (Number(e.amt) || 0); });
+
+    renderBudgetSummaryOnly();
+
+    // 9 Spending Categories
+    document.getElementById('bud-cats-wrap').innerHTML = BUDGET_CATEGORIES.map(c => {
+      const plan = Number(mb.plans[c]) || 0;
+      const act = byCat[c] || 0;
+      const pct = plan > 0 ? Math.min(100, Math.round((act / plan) * 100)) : (act > 0 ? 100 : 0);
+      const over = plan > 0 && act > plan;
+      const safeCat = esc(c).replace(/'/g, "\\'");
+      return `<div class="bud-cat">
+        <div class="bud-top">
+          <div class="bud-name">${esc(c)}</div>
+          <div class="bud-nums">
+            <span>Spent <strong style="color:${over ? '#B91C1C' : 'var(--ink)'}">${fmtINR(act)}</strong> /</span>
+            <input type="number" class="bud-plan-in" value="${plan || ''}" placeholder="Plan ₹" onchange="setCatPlan('${safeCat}', this.value)" />
+          </div>
+        </div>
+        <div class="bar-track"><div class="bar-fill ${over ? 'over' : ''}" style="width:${pct}%"></div></div>
+      </div>`;
+    }).join('');
+
+    // Daily Spend Tab
+    const totSpend = monthExps.reduce((s, e) => s + (Number(e.amt) || 0), 0);
+    document.getElementById('spend-month-tot').textContent = `Month total (${ym}): ${fmtINR(totSpend)} across ${monthExps.length} entries`;
+
+    const chipCats = ['All', ...BUDGET_CATEGORIES];
+    document.getElementById('spend-cat-chips').innerHTML = chipCats.map(c => {
+      const safeCat = esc(c).replace(/'/g, "\\'");
+      return `<button class="chip ${spendCatFilter === c ? 'active' : ''}" onclick="setSpendCatFilter('${safeCat}')">${esc(c.split(' (')[0])}</button>`;
+    }).join('');
+
+    const filtExps = monthExps.filter(e => spendCatFilter === 'All' || e.cat === spendCatFilter);
+    const sw = document.getElementById('spend-hist-list');
+    if (!filtExps.length) {
+      sw.innerHTML = '<div class="empty-state">No expenses logged for this filter yet. Tap "+ Log Spend" to track daily spending.</div>';
+    } else {
+      // Group by date
+      const groups = {};
+      filtExps.forEach(e => {
+        if (!groups[e.date]) groups[e.date] = [];
+        groups[e.date].push(e);
+      });
+      const dates = Object.keys(groups).sort().reverse();
+      sw.innerHTML = dates.map(dt => {
+        const daySum = groups[dt].reduce((s, x) => s + (Number(x.amt) || 0), 0);
+        const rows = groups[dt].map(e => `
+          <div class="entry-item">
+            <div class="entry-top" style="margin-bottom:2px;">
+              <div>
+                <div class="entry-title">${esc(e.cat)}</div>
+                ${e.note ? `<div class="entry-body">${esc(e.note)}</div>` : ''}
+              </div>
+              <div style="display:flex;align-items:center;gap:6px;">
+                <strong style="color:var(--cobalt-deep);font-size:13.5px;">${fmtINR(e.amt)}</strong>
+                <button class="entry-del" onclick="delExpense(${e.id})">&times;</button>
+              </div>
+            </div>
+          </div>`).join('');
+        return `<div class="row-between" style="font-size:11.5px;font-weight:800;color:var(--ink-muted);margin:10px 2px 5px;">
+          <span>${esc(fmtShortDate(dt))}</span><span>Day total: ${fmtINR(daySum)}</span>
+        </div>${rows}`;
+      }).join('');
+    }
+
+    // Travel Tab
+    document.getElementById('tr-saved').value = state.travelSaved || '';
+    document.getElementById('tr-target').value = state.travelTarget || '';
+    renderTravelBarOnly();
+
+    const tripSum = state.trips.reduce((s, t) => s + (Number(t.cost) || 0), 0);
+    document.getElementById('tr-stats-sub').textContent = `${state.trips.length} trips logged · ${fmtINR(tripSum)} total spent`;
+    const tw = document.getElementById('trip-hist-list');
+    if (!state.trips.length) {
+      tw.innerHTML = '<div class="empty-state">No trips logged yet. Tap "+ Log Trip" after your next getaway.</div>';
+    } else {
+      tw.innerHTML = state.trips.map(t => `
+        <div class="entry-item">
+          <div class="entry-top">
+            <div class="entry-title">${esc(t.place)}</div>
+            <button class="entry-del" onclick="delTrip(${t.id})">&times;</button>
+          </div>
+          <div style="margin-bottom:5px;">
+            <span class="badge ${t.type === 'Long' ? 'b-info' : 'b-ok'}">${esc(t.type)} Trip</span>
+            <span class="entry-date">${t.dates ? esc(t.dates) + ' · ' : ''}${fmtINR(t.cost)}</span>
+          </div>
+          ${t.note ? `<div class="entry-body">${esc(t.note)}</div>` : ''}
+        </div>`).join('');
+    }
+  }
+
+  // ==================== MODALS & BACKUP ====================
+  window.openModal = function(id) {
+    const today = isoToday();
+    ['sp-date','qc-date','pp-date','ai-date','bd-date','hb-date'].forEach(fid => {
+      const el = document.getElementById(fid);
+      if (el && !el.value) el.value = today;
+    });
+    if (id === 'm-spend') {
+      document.getElementById('sp-cat').innerHTML = BUDGET_CATEGORIES.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+    }
+    document.getElementById(id).classList.add('open');
+  };
+  window.closeModal = function(id) { document.getElementById(id).classList.remove('open'); };
+  window.bgClose = function(e, id) { if (e.target.id === id) closeModal(id); };
+
+  window.openBackupModal = function() { openModal('m-backup'); };
+  window.openResetModal = function() { openModal('m-reset'); };
+
+  function triggerDownload(filename, content, mime) {
+    try {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click();
+      setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 400);
+      return true;
+    } catch (e) { return false; }
+  }
+
+  window.downloadBackupJSON = function() {
+    const json = JSON.stringify(state, null, 2);
+    const ok = triggerDownload(`dear-rahi-backup-${isoToday()}.json`, json, 'application/json');
+    showToast(ok ? 'Backup JSON exported' : 'Use "Copy Backup Text" below');
+  };
+
+  window.copyBackupJSON = function() {
+    const json = JSON.stringify(state);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(json).then(() => showToast('Backup copied to clipboard!')).catch(() => {
+        document.getElementById('bk-paste').value = json;
+        showToast('Backup placed in box — select & copy');
+      });
+    } else {
+      document.getElementById('bk-paste').value = json;
+      showToast('Backup placed in box — select & copy');
+    }
+  };
+
+  window.importBackupFile = function(ev) {
+    const file = ev.target.files && ev.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function() {
       try {
-        var saved = localStorage.getItem("theme");
-        var dark = saved
-          ? saved === "dark"
-          : matchMedia("(prefers-color-scheme: dark)").matches;
-        if (dark) document.documentElement.classList.add("dark");
-      } catch (e) {}
-    </script>
-    <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body>
-    <header class="bar">
-      <span class="brand">Bare Template</span>
-      <button
-        id="theme-toggle"
-        class="icon-btn"
-        type="button"
-        aria-label="Switch to dark mode"
-        aria-pressed="false"
-      >
-        <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
-        </svg>
-        <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="4" />
-          <path
-            d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
-          />
-        </svg>
-      </button>
-    </header>
+        const parsed = JSON.parse(reader.result);
+        state = Object.assign(defaultState(), parsed);
+        saveState(); renderAll(); closeModal('m-backup');
+        showToast('Backup restored successfully!');
+      } catch (e) { showToast('Invalid backup file'); }
+    };
+    reader.readAsText(file);
+  };
 
-    <main>
-      <section class="card">
-        <h1>Hello</h1>
-        <p class="muted">
-          Everything is local: <code>index.html</code>, <code>style.css</code>,
-          <code>script.js</code>. No CDN, no icons to download (inline SVG only).
-        </p>
-        <button id="btn" class="btn" type="button">Click me</button>
-        <p id="out" class="muted" role="status"></p>
-      </section>
-    </main>
+  window.restoreFromPaste = function() {
+    const txt = document.getElementById('bk-paste').value.trim();
+    if (!txt) { showToast('Paste your backup JSON first'); return; }
+    try {
+      const parsed = JSON.parse(txt);
+      state = Object.assign(defaultState(), parsed);
+      document.getElementById('bk-paste').value = '';
+      saveState(); renderAll(); closeModal('m-backup');
+      showToast('Backup restored!');
+    } catch (e) { showToast('Could not read JSON text'); }
+  };
 
-    <script src="./script.js"></script>
-  </body>
+  window.exportDailyCSV = function() {
+    const hdr = ['Day','Date','Movement','Walk_Min','Posture','Fuel_Water','Warm_Mugs','Coffee_Cutoff','Mental','Reading','Closing_Reset','Energy','Note'];
+    const lines = [hdr.join(',')];
+    for (let i = 0; i < 28; i++) {
+      const { iso } = addDays(state.cycleStart, i);
+      const d = state.days[i] || {};
+      const row = [i + 1, iso, d.move || '', d.walk || '', d.posture || '', d.fuel || '', d.mugs || 0, d.coffee || '', d.mental || '', d.read || '', d.reset || '', d.energy || '', `"${String(d.note || '').replace(/"/g, '""')}"`];
+      lines.push(row.join(','));
+    }
+    triggerDownload(`dear-rahi-daily-${isoToday()}.csv`, lines.join('\n'), 'text/csv');
+    showToast('Daily CSV exported');
+  };
+
+  window.confirmResetAll = function() {
+    state = defaultState();
+    state.splashSeen = true;
+    saveState(); closeModal('m-reset'); renderAll();
+    showToast('All local entries cleared');
+  };
+
+  function renderAll() {
+    renderToday();
+    renderProgress();
+    renderLabs();
+    renderMoney();
+  }
+
+  // Init
+  if (!state.splashSeen) {
+    document.getElementById('splash').classList.remove('hidden');
+  }
+  renderTimer();
+  renderAll();
+})();
+</script>
+</body>
 </html>
